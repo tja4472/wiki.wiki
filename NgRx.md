@@ -1,0 +1,2 @@
+- [NgRx GitHub](https://github.com/ngrx/platform)
+- [Issues](https://github.com/ngrx/platform/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
