@@ -6,7 +6,7 @@
 1.  **rxjs:** Creation methods, types, schedulers and utilities
 
 ```ts
-import { defer, from, Observable, of } from 'rxjs';
+import { defer, empty, from, Observable, of } from 'rxjs';
 ```
 
 2.  **rxjs/operators:** All pipeable operators:
