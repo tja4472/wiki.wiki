@@ -1,3 +1,15 @@
 Welcome to the wiki wiki!
 
 [This Wiki](https://github.com/tja4472/wiki/wiki)
+
+```bash
+npx ng update
+```
+
+```bash
+npx ng update @angular/cli
+```
+
+```bash
+npm ls --depth=0
+```

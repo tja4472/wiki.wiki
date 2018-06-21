@@ -12,3 +12,9 @@ Enable the angular project type:
 ```bash
 ionic config set -g features.project-angular true
 ```
+
+Ionic Angular c4+
+
+```bash
+ionic start project-name sidemenu --type=angular
+```
