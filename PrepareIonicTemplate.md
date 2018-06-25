@@ -1,0 +1,76 @@
+### 1. Create Ionic Angular v4+ project
+
+`ionic start project-name sidemenu --type=angular`
+
+### 2. Install prettier
+
+`npm install --save-dev --save-exact prettier`
+
+### 3. Create .prettierrc file
+
+```json
+{
+  "singleQuote": true,
+  "trailingComma": "es5",
+  "requirePragma": false,
+  "arrowParens": "always"
+}
+```
+
+### 4. Install tslint-config-prettier
+
+`npm install --save-dev --save-exact tslint-config-prettier`
+
+### 5. Add scripts to package.json
+
+```json
+"lint": "ng lint || ECHO .",
+"e2e": "ng e2e",
+"prettier:list": "prettier --list-different \"./{e2e,src}/**/*.{scss,ts}\" || ECHO .",
+"prettier:write": "prettier --write \"./{e2e,src}/**/*.{scss,ts}\"",
+"tslint-check": "tslint-config-prettier-check ./tslint.json"  
+```
+
+### 6. Update tslint.json
+
+```json
+{
+  "rulesDirectory": ["node_modules/codelyzer"],
+  "extends": ["tslint:latest", "tslint-config-prettier"],
+  "rules": {
+    // codelyzer
+    // "component-selector": [true, "element", "tja", "kebab-case"],
+    //
+    // tslint
+    "no-console": false,
+    // "no-submodule-imports": [
+    //  true,
+    //  "rxjs",
+    //  "@angular/platform-browser",
+    //  "@angular/core/testing",
+    //  "@angular/router/testing",
+    //  "@ionic-native"
+    // ],
+    //
+    // tslint: Rules to remove errors from initial template
+    // To be removed in due course.
+    "ordered-imports": false,
+    "object-literal-sort-keys": false,
+    "one-variable-per-declaration": false,
+    "member-access": false,
+    "member-ordering": false,
+    "no-empty": false,
+    "jsdoc-format": false,
+    "no-submodule-imports": false,
+    "no-implicit-dependencies": false
+  }
+}
+```
+
+### 7. Fix versions in package.json
+
+`npm ls --depth=0`
+
+### 8. Format files
+
+`npm run prettier:write`
