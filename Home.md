@@ -13,3 +13,7 @@ npx ng update @angular/cli
 ```bash
 npm ls --depth=0
 ```
+# TSLint
+- `/* tslint:disable */`
+- `// tslint:disable:no-submodule-imports`
+
