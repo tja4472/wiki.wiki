@@ -1,2 +1,13 @@
 - [GitHub](https://github.com/ngrx/platform)
 - [Issues](https://github.com/ngrx/platform/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
+
+# Install
+
+```bash
+npm install @ngrx/schematics --save-dev --save-exact
+npm install @ngrx/store --save-exact
+npm install @ngrx/effects --save-exact
+npm install @ngrx/entity --save-exact
+npm install @ngrx/store-devtools --save-exact
+npx ng config cli.defaultCollection @ngrx/schematics
+```
