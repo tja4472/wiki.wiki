@@ -11,3 +11,19 @@ npm install @ngrx/entity --save-exact
 npm install @ngrx/store-devtools --save-exact
 npx ng config cli.defaultCollection @ngrx/schematics
 ```
+
+## app.modules.ts
+
+```ts
+@NgModule({
+    // ....
+    imports: [
+        BrowserModule,
+        IonicModule.forRoot(),
+        AppRoutingModule,
+        ComponentsModule,
+        StoreModule.forRoot({}), // <<< add this
+        EffectsModule.forRoot([]), // <<< add thias
+        // AuthModule, // <<< ngrx feature module
+  ],
+```
