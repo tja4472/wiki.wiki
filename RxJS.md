@@ -6,7 +6,7 @@
 1.  **rxjs:** Creation methods, types, schedulers and utilities
 
 ```ts
-import { defer, empty, from, Observable, of } from 'rxjs';
+import { defer, empty, from, Observable, of } from "rxjs";
 ```
 
 2.  **rxjs/operators:** All pipeable operators:
@@ -20,9 +20,34 @@ import {
   switchMap,
   take,
   tap
-} from 'rxjs/operators';
+} from "rxjs/operators";
 ```
 
 ```
 Observable.fromPromise --> from
+```
+
+#### Inner map replaces resultSelector
+
+```ts
+this.afAuth.authState
+  .pipe(
+    filter(firebaseUser => !!firebaseUser),
+    switchMap(firebaseUser =>
+      this.userDataService.getItem$(firebaseUser.uid).pipe(
+        take(1),
+        // inner map
+        map(userData => ({ firebaseUser, userData }))
+      )
+    )
+  )
+  .subscribe(x => {
+    console.log("Signed In>", x.firebaseUser.uid, x.userData);
+    const user: UserModel = {
+      email: x.firebaseUser.email,
+      name: x.firebaseUser.displayName
+    };
+
+    this.authStateReplaySubject.next(user);
+  });
 ```
