@@ -1,6 +1,8 @@
 - [GitHub](https://github.com/ngrx/platform)
 - [Issues](https://github.com/ngrx/platform/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 
+- [NgRx: Patterns and Techniques](https://blog.nrwl.io/ngrx-patterns-and-techniques-f46126e2b1e5)
+
 # Install
 
 ```bash
