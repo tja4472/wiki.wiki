@@ -51,5 +51,5 @@ this.afAuth.authState
     this.authStateReplaySubject.next(user);
   });
 ```
-https://blog.rangle.io/rxjs-where-is-the-if-else-operator/
-https://blog.angular-university.io/rxjs-higher-order-mapping/
+- https://blog.rangle.io/rxjs-where-is-the-if-else-operator/
+- https://blog.angular-university.io/rxjs-higher-order-mapping/
