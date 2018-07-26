@@ -2,3 +2,4 @@
 - [Issues](https://github.com/ionic-team/ionic/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - [Ionic Framework Meeting Notes](https://docs.google.com/document/d/1LrPDUkfXpqPIsghaSCxHyN1GIZ0TK2bwFxOZx2GKWtI/view)
 - [Forum](https://forum.ionicframework.com/c/ionic)
+- https://beta.ionicframework.com/docs
