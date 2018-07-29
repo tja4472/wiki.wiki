@@ -20,4 +20,6 @@ npm ls --depth=0
 - https://github.com/prettier/prettier
 - https://github.com/prettier/prettier-vscode
 - https://nodejs.org/en/
+- https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
+
 
