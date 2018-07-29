@@ -17,3 +17,5 @@ npm ls --depth=0
 - `/* tslint:disable */`
 - `// tslint:disable:no-submodule-imports`
 
+- https://github.com/prettier/prettier
+- https://github.com/prettier/prettier-vscode
