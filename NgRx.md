@@ -29,3 +29,15 @@ npx ng config cli.defaultCollection @ngrx/schematics
         // AuthModule, // <<< ngrx feature module
   ],
 ```
+
+### Custom RxJS operator for safe calling the service in the Effect
+https://github.com/ngrx/platform/issues/1224
+```ts
+const effect$: Observable<FooSuccess|FooError> = actions$.pipe(
+  ofType<Foo>(FOO),
+  concatMap(a => this.service.fetch(a.bar).pipe(
+    map(resp => new FooSuccess(resp)),
+    catchError(e => of(new FooError()))
+  )),
+);
+```
