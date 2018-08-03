@@ -1,6 +1,26 @@
 ### 1. Create Ionic Angular v4+ project
 
-`ionic start project-name sidemenu --type=angular`
+`ionic start <project-name> sidemenu --type=angular`
+
+#### 1.1 Update Angular
+
+`ng update`
+
+#### 1.2 Add PWA
+`ng add  @angular/pwa`
+
+#### 1.3 Remove @ionic-native
+
+- app.component.ts
+- app.module.ts
+
+#### 1.4 Update Ionic
+
+`npm outdated`
+
+#### 1.5 Update @angular-devkit
+
+`npm outdated`
 
 ### 2. Install prettier
 
