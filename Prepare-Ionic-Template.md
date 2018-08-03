@@ -99,3 +99,24 @@
 ### 9. Lint Files
 
 `npm run lint`
+
+### 10. NgRx
+
+```json
+ "dependencies": {
+    "@ngrx/effects": "6.1.0",
+    "@ngrx/entity": "6.1.0",
+    "@ngrx/router-store": "6.1.0",
+    "@ngrx/store": "6.1.0",
+    "@ngrx/store-devtools": "6.1.0",
+  },
+  "devDependencies": {
+     "@ngrx/schematics": "6.1.0",
+}
+```
+### 11. angularfire
+ "dependencies": {
+    "angularfire2": "5.0.0-rc.11",
+    "core-js": "2.5.7",
+    "firebase": "5.3.0",
+  },
