@@ -7,7 +7,8 @@
 `ng update`
 
 #### 1.2 Add PWA
-`ng add  @angular/pwa`
+
+`ng add @angular/pwa`
 
 #### 1.3 Remove @ionic-native
 
@@ -94,3 +95,7 @@
 ### 8. Format files
 
 `npm run prettier:write`
+
+### 9. Lint Files
+
+`npm run lint`
