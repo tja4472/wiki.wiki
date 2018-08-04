@@ -11,6 +11,7 @@ npm install @ngrx/store --save-exact
 npm install @ngrx/effects --save-exact
 npm install @ngrx/entity --save-exact
 npm install @ngrx/store-devtools --save-exact
+npm install @ngrx/router-store --save-exact
 npx ng config cli.defaultCollection @ngrx/schematics
 ```
 
@@ -25,7 +26,7 @@ npx ng config cli.defaultCollection @ngrx/schematics
         AppRoutingModule,
         ComponentsModule,
         StoreModule.forRoot({}), // <<< add this
-        EffectsModule.forRoot([]), // <<< add thias
+        EffectsModule.forRoot([]), // <<< add this
         // AuthModule, // <<< ngrx feature module
   ],
 ```
