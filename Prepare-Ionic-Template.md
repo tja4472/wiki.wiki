@@ -124,3 +124,32 @@
   "firebase": "5.3.0",
 },
 ```
+
+### 12. Fix: Tree type is not supported.
+
+Remove from package.json
+
+```
+@ionic/ng-toolkit
+@ionic/schematics-angular
+@angular-devkit/architect
+@angular-devkit/build-angular
+@angular-devkit/core
+@angular-devkit/schematics
+```
+
+Remove from angular.json
+
+```
+"cli": {
+  "defaultCollection": "@ionic/schematics-angular"
+},
+"schematics": {
+  "@ionic/schematics-angular:component": {
+    "styleext": "scss"
+  },
+  "@ionic/schematics-angular:page": {
+    "styleext": "scss"
+  }
+}
+```
