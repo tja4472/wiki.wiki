@@ -125,7 +125,7 @@
 },
 ```
 
-### 12. Fix: Tree type is not supported.
+### 12. Fix: Tree type is not supported when running, ng generate @ngrx/schematics:feature task --group
 
 Remove from package.json
 
