@@ -18,6 +18,11 @@ npx ng config cli.defaultCollection @ngrx/schematics
 ## app.modules.ts
 
 ```ts
+import { EffectsModule } from '@ngrx/effects';
+import { routerReducer, StoreRouterConnectingModule } from '@ngrx/router-store';
+import { StoreModule } from '@ngrx/store';
+import { StoreDevtoolsModule } from '@ngrx/store-devtools';
+
 @NgModule({
     // ....
     imports: [
@@ -25,20 +30,33 @@ npx ng config cli.defaultCollection @ngrx/schematics
         IonicModule.forRoot(),
         AppRoutingModule,
         ComponentsModule,
-        StoreModule.forRoot({}), // <<< add this
-        EffectsModule.forRoot([]), // <<< add this
+        // Add these
+        StoreModule.forRoot({
+          router: routerReducer,
+        }), 
+        EffectsModule.forRoot([]),   
+        StoreRouterConnectingModule.forRoot({
+          stateKey: 'router', // name of reducer key
+        }),
+        StoreDevtoolsModule.instrument({
+          name: 'NgRx 2018',
+        }),
         // AuthModule, // <<< ngrx feature module
   ],
 ```
 
 ### Custom RxJS operator for safe calling the service in the Effect
+
 https://github.com/ngrx/platform/issues/1224
+
 ```ts
-const effect$: Observable<FooSuccess|FooError> = actions$.pipe(
+const effect$: Observable<FooSuccess | FooError> = actions$.pipe(
   ofType<Foo>(FOO),
-  concatMap(a => this.service.fetch(a.bar).pipe(
-    map(resp => new FooSuccess(resp)),
-    catchError(e => of(new FooError()))
-  )),
+  concatMap(a =>
+    this.service.fetch(a.bar).pipe(
+      map(resp => new FooSuccess(resp)),
+      catchError(e => of(new FooError()))
+    )
+  )
 );
 ```
