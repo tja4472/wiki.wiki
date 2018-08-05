@@ -129,7 +129,9 @@ Edit .gitignore
 src/environments/
 ```
 
-### 11. AngularFire
+### 12. AngularFire
+
+Edit package.json
 
 ```json
 "dependencies": {
@@ -137,6 +139,52 @@ src/environments/
   "core-js": "2.5.7",
   "firebase": "5.3.0",
 },
+```
+
+Edit src/environments/environment.ts
+
+```ts
+export const environment = {
+  production: false,
+  firebase: {
+    apiKey: "XXXXX",
+    authDomain: "XXXX",
+    databaseURL: "XXXX",
+    projectId: "XXXX",
+    storageBucket: "XXXX",
+    messagingSenderId: "XXXX"
+  }
+};
+```
+
+Edit src/environments/environment.prod.ts
+
+```ts
+export const environment = {
+  production: true,
+  firebase: {
+    apiKey: "XXXXX",
+    authDomain: "XXXX",
+    databaseURL: "XXXX",
+    projectId: "XXXX",
+    storageBucket: "XXXX",
+    messagingSenderId: "XXXX"
+  }
+};
+```
+
+Edit src/app/app.module.ts
+
+```
+import { AngularFireModule } from 'angularfire2';
+import { AngularFireAuthModule } from 'angularfire2/auth';
+import { AngularFirestoreModule } from 'angularfire2/firestore';
+
+    IonicModule.forRoot(),
+    AngularFireModule.initializeApp(environment.firebase),
+    AngularFirestoreModule.enablePersistence(),
+    AngularFireAuthModule,
+    AngularFirestoreModule,  
 ```
 
 ### 12. Fix: Tree type is not supported when running, ng generate @ngrx/schematics:feature task --group
