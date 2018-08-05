@@ -115,6 +115,20 @@
 }
 ```
 
+### 11. Remove environments folder from git
+
+Remove environments folder from git but NOT local
+
+```sh
+git rm -r --cached src/environments
+```
+
+Edit .gitignore
+
+```
+src/environments/
+```
+
 ### 11. AngularFire
 
 ```json
