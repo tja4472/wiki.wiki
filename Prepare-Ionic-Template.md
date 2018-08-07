@@ -88,6 +88,30 @@
 }
 ```
 
+### 7. Enable Typescript path mapping
+
+https://www.typescriptlang.org/docs/handbook/module-resolution.html#path-mapping
+
+Edit tsconfig.json
+
+```json
+"compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "@app/*": ["app/*"],
+      "@components/*": ["app/components/*"],
+    },
+}
+```
+
+So can now
+
+```ts
+// tslint:disable:no-implicit-dependencies
+// tslint:disable:no-submodule-imports
+import * as fromHomePageActions from "@app/home/actions/home-page.actions";
+```
+
 ### 7. Fix versions in package.json
 
 `npm ls --depth=0`
