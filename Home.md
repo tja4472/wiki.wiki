@@ -21,5 +21,6 @@ npm ls --depth=0
 - https://github.com/prettier/prettier-vscode
 - https://nodejs.org/en/
 - https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
+- https://github.com/nrwl/nx-examples
 
 
