@@ -107,8 +107,6 @@ Edit tsconfig.json
 So can now
 
 ```ts
-// tslint:disable:no-implicit-dependencies
-// tslint:disable:no-submodule-imports
 import * as fromHomePageActions from "@app/home/actions/home-page.actions";
 ```
 
