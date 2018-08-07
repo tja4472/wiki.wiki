@@ -22,5 +22,7 @@ npm ls --depth=0
 - https://nodejs.org/en/
 - https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
 - https://github.com/nrwl/nx-examples
+- https://stackblitz.com/edit/angular-nx-ngrx-facade-demo
+
 
 
