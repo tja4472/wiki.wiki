@@ -21,6 +21,7 @@ npm ls --depth=0
 - https://github.com/prettier/prettier-vscode
 - https://nodejs.org/en/
 - https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node
+- [Nrwl Nx](https://nrwl.io/nx)
 - https://github.com/nrwl/nx-examples
 - https://stackblitz.com/edit/angular-nx-ngrx-facade-demo
 - https://github.com/nrwl/angular-console
