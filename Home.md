@@ -25,6 +25,8 @@ npm ls --depth=0
 - https://github.com/nrwl/nx-examples
 - https://stackblitz.com/edit/angular-nx-ngrx-facade-demo
 - https://github.com/nrwl/angular-console
+- https://github.com/alexjoverm/tslint-config-prettier
+
 
 
 
