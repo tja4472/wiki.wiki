@@ -2,6 +2,8 @@
 - [Issues](https://github.com/ionic-team/ionic-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - https://beta.ionicframework.com/docs/cli/overview
 
+- [Cli Change Log](https://github.com/ionic-team/ionic-cli/blob/master/packages/ionic/CHANGELOG.md)
+
 ```bash
 npm install -g ionic
 ```
