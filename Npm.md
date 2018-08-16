@@ -1,5 +1,7 @@
-- [GitHub](https://github.com/npm/npm)
-- [Issues](https://github.com/npm/npm/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
+- [Announcements](https://npm.community/c/announcements?order=activity)
+- [Bugs](https://npm.community/c/bugs?order=activity)
+- [GitHub](https://github.com/npm/cli)
+- [Support](https://npm.community/c/support?order=activity)
 
 ```bash
 npm ls -g --depth=0
