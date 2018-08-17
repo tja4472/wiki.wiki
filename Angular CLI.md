@@ -6,3 +6,21 @@
 ```bash
 npm install -g @angular/cli
 ```
+
+## Test single spec file
+
+To test home.page.spec.ts:
+
+Edit src\tests.ts.
+
+Change
+
+```ts
+const context = require.context("./", true, /\.spec\.ts$/);
+```
+
+to
+
+```ts
+const context = require.context("./", true, /home.page\.spec\.ts$/);
+```
