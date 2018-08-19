@@ -24,3 +24,6 @@ to
 ```ts
 const context = require.context("./", true, /home.page\.spec\.ts$/);
 ```
+## Test with sourcemaps
+
+`ng test --source-map`
