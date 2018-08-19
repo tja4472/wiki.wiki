@@ -51,6 +51,26 @@
 "prettier:write": "prettier --write \"./{e2e,src}/**/*.{scss,ts}\"",
 "tslint-check": "tslint-config-prettier-check ./tslint.json"  
 ```
+### 6. Update launch.json
+
+```json
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "ng serve",
+            "url": "http://localhost:4200/#",
+            "webRoot": "${workspaceRoot}"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "ng test",
+            "url": "http://localhost:9876/debug.html",
+            "webRoot": "${workspaceRoot}"
+        } 
+```
 
 ### 6. Update tslint.json
 
