@@ -4,4 +4,4 @@
 - [Changelog](https://github.com/angular/angular/blob/master/CHANGELOG.md)
 - [NgModules](https://angular.io/guide/ngmodules)
 - [Routing & Navigation](https://angular.io/guide/router)
-
+- [Testing](https://angular.io/guide/testing)

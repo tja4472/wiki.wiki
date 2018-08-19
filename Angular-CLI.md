@@ -7,6 +7,11 @@
 npm install -g @angular/cli
 ```
 
+## Test single spec or suite
+
+`fit` or `fdescribe`
+https://jasmine.github.io/api/3.2/global.html#fit
+
 ## Test single spec file
 
 To test home.page.spec.ts:
@@ -24,6 +29,7 @@ to
 ```ts
 const context = require.context("./", true, /home.page\.spec\.ts$/);
 ```
+
 ## Test with sourcemaps
 
 `ng test --source-map`
