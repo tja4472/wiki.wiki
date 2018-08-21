@@ -5,3 +5,9 @@
 - [NgModules](https://angular.io/guide/ngmodules)
 - [Routing & Navigation](https://angular.io/guide/router)
 - [Testing](https://angular.io/guide/testing)
+
+## Tree-shakable providers
+
+- [Providers](https://angular.io/guide/providers)
+- [Tree-shakable providers](https://angular.io/guide/dependency-injection#tree-shakable-providers)
+- [Tree Shakeable Providers and Services in Angular](https://coryrylan.com/blog/tree-shakeable-providers-and-services-in-angular)
