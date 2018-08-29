@@ -44,7 +44,7 @@
 ## Rebase branch using merge.
 
 1. Open project in vscode.
-2. Change branch
+2. Change to pull request branch.
 3. In terminal: `git merge master`
 4. Fix conflicts.
 5. Commit the result.
@@ -105,3 +105,4 @@ D---E---F---G master
 - https://help.github.com/articles/fork-a-repo/
 - https://help.github.com/articles/syncing-a-fork/
 - https://help.github.com/articles/pushing-to-a-remote/
+- [Merging vs. Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
