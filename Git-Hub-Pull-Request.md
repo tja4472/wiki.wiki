@@ -51,7 +51,11 @@
 
 ## Rebase branch using rebase.
 
-1. To Do.
+1. Open project in vscode.
+2. Change to pull request branch.
+3. In terminal: `git rebase master`
+4. Fix conflicts.
+5. Commit the result.
 
 ## Perform rebase in temporary branch
 
