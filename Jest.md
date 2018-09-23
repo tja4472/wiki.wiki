@@ -11,6 +11,9 @@ npx jest --testPathPattern=sign-in-form.component.spec.ts --watch
 ```sh
 npx jest --testNamePattern='Sign In Page'
 ```
+```sh
+npx jest --clearCache
+```
 
 ### jestGlobalMocks.ts
 
