@@ -28,6 +28,7 @@ npm ls --depth=0
 - https://github.com/alexjoverm/tslint-config-prettier
 - https://blog.angularindepth.com/
 - https://github.com/thymikee/jest-preset-angular
+- https://vsavkin.com/functional-typescript-316f0e003dc6
 
 
 
