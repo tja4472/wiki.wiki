@@ -31,6 +31,7 @@ npm ls --depth=0
 - https://vsavkin.com/functional-typescript-316f0e003dc6
 - https://github.com/johnpapa/angular-ngrx-data
 - https://material.angular.io/
+- https://github.com/tomastrajan/angular-ngrx-material-starter
 
 
 
