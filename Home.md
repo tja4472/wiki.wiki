@@ -32,6 +32,7 @@ npm ls --depth=0
 - https://github.com/johnpapa/angular-ngrx-data
 - https://material.angular.io/
 - https://github.com/tomastrajan/angular-ngrx-material-starter
+- https://www.cypress.io/
 
 
 
