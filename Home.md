@@ -33,6 +33,7 @@ npm ls --depth=0
 - https://material.angular.io/
 - https://github.com/tomastrajan/angular-ngrx-material-starter
 - https://www.cypress.io/
+- https://www.regular-expressions.info/tutorial.html
 
 
 
