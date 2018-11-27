@@ -34,6 +34,7 @@ npm ls --depth=0
 - https://github.com/tomastrajan/angular-ngrx-material-starter
 - https://www.cypress.io/
 - https://www.regular-expressions.info/tutorial.html
+- https://gitforwindows.org/
 
 
 
