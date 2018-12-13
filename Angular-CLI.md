@@ -1,6 +1,7 @@
 # Angular CLI
 
-- [Angular CLI](https://cli.angular.io/)
+- [Angular CLI](https://angular.io/cli)
+- [Angular CLI- old](https://cli.angular.io/)
 - [Issues](https://github.com/angular/angular-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - [Releases](https://github.com/angular/angular-cli/releases)
 
