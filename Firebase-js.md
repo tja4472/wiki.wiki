@@ -1,0 +1,3 @@
+- [GitHub](https://github.com/firebase/firebase-js-sdk)
+- [Issues](https://github.com/firebase/firebase-js-sdk/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
+- [Release Notes](https://firebase.google.com/support/release-notes/js)
