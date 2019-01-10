@@ -13,7 +13,9 @@ npx ng update @angular/cli
 ```bash
 npm ls --depth=0
 ```
+
 # TSLint
+
 - `/* tslint:disable */`
 - `// tslint:disable:no-submodule-imports`
 
@@ -36,9 +38,23 @@ npm ls --depth=0
 - https://www.regular-expressions.info/tutorial.html
 - https://gitforwindows.org/
 
+## Inspect the value of an object in your Angular components
 
+```html
+<pre>{{ user | json }}</pre>
 
+<pre>{{ user$ | async | json }}</pre>
+```
 
+```html
+<pre>
+Form Value: {{ loginForm.value | json }}
+</pre>
+```
 
-
-
+```
+Form Value: {
+  "username": "",
+  "password": ""
+}
+```
