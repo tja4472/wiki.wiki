@@ -22,3 +22,8 @@ npm outdated
 ``` bash
 npm install npm@latest -g
 ```
+
+To list all globally linked modules
+```sh
+npm ls -g --depth=0 --link=true
+```
