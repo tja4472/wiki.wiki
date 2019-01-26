@@ -37,6 +37,7 @@ npm ls --depth=0
 - https://www.cypress.io/
 - https://www.regular-expressions.info/tutorial.html
 - https://gitforwindows.org/
+- https://www.protractortest.org/
 
 ## Inspect the value of an object in your Angular components
 
