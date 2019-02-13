@@ -39,6 +39,7 @@ npm ls --depth=0
 - https://gitforwindows.org/
 - https://www.protractortest.org/
 - https://sites.google.com/a/chromium.org/chromedriver/downloads
+- https://toddmotto.com/ngrx-store-testing-actions
 
 ## Inspect the value of an object in your Angular components
 
