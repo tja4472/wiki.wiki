@@ -103,7 +103,10 @@ git rebase master
              /
 D---E---F---G master
 ```
-
+https://samwize.com/2014/01/15/how-to-remove-a-commit-that-is-already-pushed-to-github/
+git checkout .......
+git reset 0f322b3 --hard
+git push origin -f
 # References
 
 - https://help.github.com/articles/fork-a-repo/
