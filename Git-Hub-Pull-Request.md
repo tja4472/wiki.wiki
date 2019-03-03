@@ -32,6 +32,7 @@
 ## Create branch for Pull Request
 
 - Use vscode.
+- Select a ref to create a new branch from: HEAD
 
 ## Make forked master on GitHub even with source project master.
 
@@ -103,7 +104,7 @@ git rebase master
              /
 D---E---F---G master
 ```
-
+## Reset to commit 0f322b3
 https://samwize.com/2014/01/15/how-to-remove-a-commit-that-is-already-pushed-to-github/
 git checkout .......
 git reset 0f322b3 --hard
