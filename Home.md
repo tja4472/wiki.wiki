@@ -61,3 +61,6 @@ Form Value: {
   "password": ""
 }
 ```
+https://github.com/nodejs/node-gyp
+Requires Python 2.7
+https://github.com/felixrieseberg/windows-build-tools
