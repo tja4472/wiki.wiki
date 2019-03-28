@@ -40,6 +40,7 @@ npm ls --depth=0
 - https://www.protractortest.org/
 - https://sites.google.com/a/chromium.org/chromedriver/downloads
 - https://toddmotto.com/ngrx-store-testing-actions
+- https://github.com/bazelbuild/bazel
 
 ## Inspect the value of an object in your Angular components
 
