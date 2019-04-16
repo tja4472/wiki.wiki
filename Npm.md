@@ -2,6 +2,7 @@
 - [Bugs](https://npm.community/c/bugs?order=activity)
 - [GitHub](https://github.com/npm/cli)
 - [Support](https://npm.community/c/support?order=activity)
+- [Documentation](https://docs.npmjs.com/)
 
 ```bash
 npm ls -g --depth=0
@@ -19,11 +20,12 @@ npm outdated -g
 npm outdated
 ```
 
-``` bash
+```bash
 npm install npm@latest -g
 ```
 
 To list all globally linked modules
+
 ```sh
 npm ls -g --depth=0 --link=true
 ```
