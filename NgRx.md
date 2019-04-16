@@ -5,7 +5,7 @@
 
 # Install
 
-```bash
+```sh
 npm install @ngrx/schematics --save-dev --save-exact
 npm install @ngrx/store --save-exact
 npm install @ngrx/effects --save-exact
@@ -14,6 +14,29 @@ npm install @ngrx/store-devtools --save-exact
 npm install @ngrx/router-store --save-exact
 npx ng config cli.defaultCollection @ngrx/schematics
 ```
+
+# Install Nightly Builds
+
+```sh
+npm install github:ngrx/schematics-builds --save-dev
+
+npm install github:ngrx/store-builds
+npm install github:ngrx/store-devtools-builds
+npm install github:ngrx/effects-builds
+npm install github:ngrx/router-store-builds
+npm install github:ngrx/entity-builds
+```
+
+### Work with Branches - Table test
+
+---
+
+| Git Command                                                              |                                       Description |
+| :----------------------------------------------------------------------- | ------------------------------------------------: |
+| `git branch`                                                             | List all local branches in the current repository |
+| git branch -b <branch-name>                                              |                               Create a new branch |
+| git branch -d <branch-name>                                              |                                   Delete a branch |
+| git checkout `--no-track -b <branch-name> <remote-name>/<remote-branch>` |    Create a local branch based on a remote branch |
 
 ## app.modules.ts
 
@@ -33,8 +56,8 @@ import { StoreDevtoolsModule } from '@ngrx/store-devtools';
         // Add these
         StoreModule.forRoot({
           router: routerReducer,
-        }), 
-        EffectsModule.forRoot([]),   
+        }),
+        EffectsModule.forRoot([]),
         StoreRouterConnectingModule.forRoot({
           stateKey: 'router', // name of reducer key
         }),
@@ -52,10 +75,10 @@ https://github.com/ngrx/platform/issues/1224
 ```ts
 const effect$: Observable<FooSuccess | FooError> = actions$.pipe(
   ofType<Foo>(FOO),
-  concatMap(a =>
+  concatMap((a) =>
     this.service.fetch(a.bar).pipe(
-      map(resp => new FooSuccess(resp)),
-      catchError(e => of(new FooError()))
+      map((resp) => new FooSuccess(resp)),
+      catchError((e) => of(new FooError()))
     )
   )
 );
