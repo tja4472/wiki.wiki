@@ -1,4 +1,4 @@
-- [Home](https://github.com/tja4472/wiki/wiki)
+- [Home](Home)
 - [npm](Npm)
 - Ngrx
   - Schematics
