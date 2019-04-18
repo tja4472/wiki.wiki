@@ -1,4 +1,7 @@
 - [Home](https://github.com/tja4472/wiki/wiki)
 - [npm](Npm)
+- Ngrx
+  - Schematics
+    - [Store](NgRx-Schematics-Store)
 - Blah
   - Blah Blah
