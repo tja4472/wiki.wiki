@@ -24,11 +24,6 @@ ng generate store <name> [options]
 ng generate st <name> [options]
 ```
 
-| 0123456789 | 0123456789                                                                                                                                                                                                                                                                                           |
-| :--------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| --project  | aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br><br>Alias: -p<br>Default: |
-| --project  | aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br><br>Alias: -p<br>Default: |
-
 ## Arguments
 
 | Argument  | Description           |
@@ -37,10 +32,16 @@ ng generate st <name> [options]
 
 ## Options
 
-| Option    | Description b                                                                                                                                                                                                   |
-| :-------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| --project | Provide the project name where the state files will be created.<br><br>Alias: -p<br>Default:                                                                                                                    |
-| --module  | Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`. <br><br>Alias: -m<br><br>Default: |
+| Option               | Description                                  |
+| :------------------- | -------------------------------------------- |
+| --project            | Blah<br/><br/>Alias: `-p`<br/>Default:       |
+| --module             | Blah<br/><br/>Alias: `-m`<br/>Default:       |
+| --root=true \| false | Blah<br/><br/>Alias:<br/>Default: `false`    |
+| --statePath          | Blah<br/><br/>Alias:<br/>Default: `reducers` |
+| --stateInterface     | Blah<br/><br/>Alias:<br/>Default: `State`    |
+
+| --project | Provide the project name where <pre>the state files</pre> will be created.<br><br>Alias: -p<br>Default: |
+| --module | Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`. <br><br>Alias: -m<br><br>Default: |
 
 | --flat=true \| false | Flag to indicate if a dir is created. |
 | --root=true \| false | Flag to setup the root state or feature state. <br><br>Default: true |
@@ -48,7 +49,8 @@ ng generate st <name> [options]
 | | (-m) |
 
 |
-| --spec | Specifies if a spec file is generated. |
+| --spec | Specifies if a spec file is
+generated. |
 | --state-interface (-si) | Specifies the interface for the state. |
 | --state-path | |
 
@@ -63,3 +65,8 @@ ng generate st <name> [options]
 | --spec                  |         Specifies if a spec file is generated. |
 | --state-interface (-si) |         Specifies the interface for the state. |
 | --state-path            |                                                |
+
+| 0123456789 | 0123456789 Hello                                                                                                                                                                                                                                                                                       |
+| :--------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| --project  | aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br/>aaaaa aaaaa aaaaa aaaaa<br/>aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br><br>Alias: -p<br>Default: |
+| --project  | aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br><br>Alias: -p<br>Default:   |
