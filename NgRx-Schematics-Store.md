@@ -46,12 +46,22 @@ ng generate st <name> [options]
 - `--module`
   - Alias: `-m`
   - Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`.
-- **--root=true \| false**
+
+**--root=true \| false**
+    
+     When used with the `--module` option, it registers the state within the `Angular Module` using `StoreModule.forRoot`. The `--root` option should only be used to setup the global `@ngrx/store` providers.
 
   - Type: `boolean`
   - Default: `false`
 
-  When used with the `--module` option, it registers the state within the `Angular Module` using `StoreModule.forRoot`. The `--root` option should only be used to setup the global `@ngrx/store` providers.
+- **--root=true \| false**
+    
+    When used with the `--module` option, it registers the state within the `Angular Module` using `StoreModule.forRoot`. The `--root` option should only be used to setup the global `@ngrx/store` providers.
+
+  - Type: `boolean`
+  - Default: `false`
+
+
 
 | --project | Provide the project name where <pre>the state files</pre> will be created.<br><br>Alias: -p<br>Default: |
 | --module | Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`. <br><br>Alias: -m<br><br>Default: |
