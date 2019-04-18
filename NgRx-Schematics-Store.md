@@ -24,6 +24,11 @@ ng generate store <name> [options]
 ng generate st <name> [options]
 ```
 
+| 0123456789 | 0123456789                                                                                                                                                                                                                                                                                           |
+| :--------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| --project  | aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br><br>Alias: -p<br>Default: |
+| --project  | aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br>aaaaa aaaaa aaaaa aaaaa<br><br>Alias: -p<br>Default: |
+
 ## Arguments
 
 | Argument  | Description           |
