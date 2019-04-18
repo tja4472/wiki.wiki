@@ -48,20 +48,33 @@ ng generate st <name> [options]
   - Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`.
 
 **--root=true \| false**
-    
-     When used with the `--module` option, it registers the state within the `Angular Module` using `StoreModule.forRoot`. The `--root` option should only be used to setup the global `@ngrx/store` providers.
+  
+ When used with the `--module` option, it registers the state within the `Angular Module` using `StoreModule.forRoot`. The `--root` option should only be used to setup the global `@ngrx/store` providers.
 
-  - Type: `boolean`
-  - Default: `false`
+- Type: `boolean`
+- Default: `false`
 
 - **--root=true \| false**
-    
-    When used with the `--module` option, it registers the state within the `Angular Module` using `StoreModule.forRoot`. The `--root` option should only be used to setup the global `@ngrx/store` providers.
+
+  When used with the `--module` option, it registers the state within the `Angular Module` using `StoreModule.forRoot`. The `--root` option should only be used to setup the global `@ngrx/store` providers.
 
   - Type: `boolean`
   - Default: `false`
 
+## Examples
 
+Generate the initial state management files and register it within the `app.module.ts`.
+
+```sh
+ng generate store State --root --module app.module.ts
+
+ng generate @ngrx/schematics:store State --root --module app.module.ts
+```
+
+```sh
+CREATE src/app/reducers/index.ts
+UPDATE src/app/app.module.ts
+```
 
 | --project | Provide the project name where <pre>the state files</pre> will be created.<br><br>Alias: -p<br>Default: |
 | --module | Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`. <br><br>Alias: -m<br><br>Default: |
