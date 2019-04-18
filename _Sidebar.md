@@ -1,4 +1,4 @@
 - [Home](https://github.com/tja4472/wiki/wiki)
-- [npm](https://github.com/tja4472/wiki/wiki/Npm)
+- [npm](Npm)
 - Blah
   - Blah Blah
