@@ -32,13 +32,26 @@ ng generate st <name> [options]
 
 ## Options
 
-| Option               | Description                                  |
-| :------------------- | -------------------------------------------- |
-| --project            | Blah<br/><br/>Alias: `-p`<br/>Default:       |
-| --module             | Blah<br/><br/>Alias: `-m`<br/>Default:       |
-| --root=true \| false | Blah<br/><br/>Alias:<br/>Default: `false`    |
-| --statePath          | Blah<br/><br/>Alias:<br/>Default: `reducers` |
-| --stateInterface     | Blah<br/><br/>Alias:<br/>Default: `State`    |
+| Option               | Description                                                |
+| :------------------- | ---------------------------------------------------------- |
+| --project=_project_  | The name of the project.<br/><br/>Alias: `-p`<br/>Default: |
+| --module             | Blah<br/><br/>Alias: `-m`<br/>Default:                     |
+| --root=true \| false | Blah<br/><br/>Alias:<br/>Default: `false`                  |
+| --statePath          | Blah<br/><br/>Alias:<br/>Default: `reducers`               |
+| --stateInterface     | Blah<br/><br/>Alias:<br/>Default: `State`                  |
+
+- `--project`
+  - Alias: `-p`
+  - Provide the project name where the state files will be created.
+- `--module`
+  - Alias: `-m`
+  - Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`.
+- **--root=true \| false**
+
+  - Type: `boolean`
+  - Default: `false`
+
+  When used with the `--module` option, it registers the state within the `Angular Module` using `StoreModule.forRoot`. The `--root` option should only be used to setup the global `@ngrx/store` providers.
 
 | --project | Provide the project name where <pre>the state files</pre> will be created.<br><br>Alias: -p<br>Default: |
 | --module | Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`. <br><br>Alias: -m<br><br>Default: |
