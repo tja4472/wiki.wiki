@@ -34,6 +34,14 @@ ng generate st <name> [options]
 | stateInterface | State    |       | string  |
 | statePath      | reducers |       | string  |
 
+### --module
+
+Provide the path to a file containing an `Angular Module` and the feature state will be added to its `imports` array using `StoreModule.forFeature` or `StoreModule.forRoot`.
+
+### --project
+
+Provide the project name where the state files will be created.
+
 **--module**
 
 ---
