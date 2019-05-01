@@ -1,4 +1,6 @@
 - [Home](Home)
+- [Angular](Angular)
+- [Angular CLI](Angular-CLI)
 - [npm](Npm)
 - Ngrx
   - Schematics
