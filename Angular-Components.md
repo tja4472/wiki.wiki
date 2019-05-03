@@ -15,6 +15,8 @@ ng add @angular/material@next
 # UPDATE src/styles.css (181 bytes)
 ```
 
+or
+
 ```sh
 ng add @angular/material@next --theme=indigo-pink --gestures=false --animations
 ```
