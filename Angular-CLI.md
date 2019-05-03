@@ -18,6 +18,50 @@ npx @angular/cli@next new sample-project
 # Which stylesheet format would you like to use? CSS
 ```
 
+## https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81
+
+```sh
+npx @angular/cli@next new testAaaa --style=css --routing
+```
+
+```sh
+ng generate module core
+# CREATE src/app/core/core.module.ts (188 bytes)
+```
+
+```ts
+// core/index.ts
+export * from './core.module';
+```
+
+```sh
+ng generate module shared
+# CREATE src/app/shared/shared.module.ts (188 bytes)
+```
+
+```ts
+// shared/index.ts
+export * from './shared.module';
+```
+
+### Add prettier
+
+[prettier](prettier)
+
+### Update `tsconfig.json`
+
+```json
+// tsconfig.json
+"compilerOptions": {
+  "baseUrl": "./",
+  "paths": {
+     "#app/*": ["src/app/*"],
+     "#env/*": ["src/environments/*"]
+  },
+// ...
+}
+```
+
 ## Disable sharing anonymous usage data
 
 ```sh
