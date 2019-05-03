@@ -1,9 +1,9 @@
 - [Home](Home)
-- [Angular](Angular)
-- [Angular CLI](Angular-CLI)
+- Angular
+  - [Angular](Angular)
+  - [Angular CLI](Angular-CLI)
+  - [Angular Components](Angular-Components)
 - [npm](Npm)
 - Ngrx
   - Schematics
     - [Store](NgRx-Schematics-Store)
-- Blah
-  - Blah Blah
