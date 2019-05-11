@@ -48,6 +48,34 @@ export * from './shared.module';
 
 [prettier](prettier)
 
+https://github.com/schuchard/prettier-schematic
+
+```sh
+ng add @schuchard/prettier
+
+# Specify the line length that the printer will wrap on (default: 80): 80
+# Specify the number of spaces per indentation-level: 2
+# Print semicolons at the ends of statements?: y
+# Use single quotes instead of double quotes?: y
+# Print trailing commas wherever possible when multi-line?: es5
+# Add lint-staged for running Prettier against staged files?: y
+# Format all Angular Files {js,json,css,md,ts,html,component.html}: y
+
+# CREATE .prettierignore (17 bytes)
+# CREATE prettier.config.js (319 bytes)
+# UPDATE package.json (1873 bytes)
+# UPDATE tslint.json (2025 bytes)
+# UPDATE .editorconfig (246 bytes)
+```
+
+```sh
+ng add @schuchard/prettier --printWidth=80 --tabWidth=2 --semi --arrowParens=always --trailingComma=es5 --singleQuote --lintStaged --formatAllAngularFiles
+```
+
+--arrowParens=always
+trailingComma: "es5",
+singleQuote
+
 ### Update `tsconfig.json`
 
 ```json
