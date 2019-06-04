@@ -42,6 +42,7 @@ npm ls --depth=0
 - https://toddmotto.com/ngrx-store-testing-actions
 - https://github.com/bazelbuild/bazel
 - https://itnext.io/
+- https://github.com/AnthonyNahas/ngx-auth-firebaseui
 
 ## Inspect the value of an object in your Angular components
 
