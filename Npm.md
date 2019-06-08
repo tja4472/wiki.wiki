@@ -8,11 +8,11 @@
 
 https://npm.community/t/npm-outdated-throw-an-error-cannot-read-property-length-of-undefined/5929
 
-## AA
-
 ```sh
 npm i -g npm@6.9.1-next.0
 ```
+
+## AA
 
 ```bash
 npm ls -g --depth=0
