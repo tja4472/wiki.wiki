@@ -4,6 +4,16 @@
 - [Support](https://npm.community/c/support?order=activity)
 - [Documentation](https://docs.npmjs.com/)
 
+## ‘npm outdated’ throw an error (Cannot read property ‘length’ of undefined)
+
+https://npm.community/t/npm-outdated-throw-an-error-cannot-read-property-length-of-undefined/5929
+
+## AA
+
+```sh
+npm i -g npm@6.9.1-next.0
+```
+
 ```bash
 npm ls -g --depth=0
 ```
