@@ -12,6 +12,12 @@ https://npm.community/t/npm-outdated-throw-an-error-cannot-read-property-length-
 npm i -g npm@6.9.1-next.0
 ```
 
+## npm cache verify
+
+```
+npm cache verify
+```
+
 ## AA
 
 ```bash
