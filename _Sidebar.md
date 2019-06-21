@@ -4,6 +4,7 @@
   - [Angular CLI](Angular-CLI)
   - [Angular Components](Angular-Components)
 - [npm](Npm)
+- [nvm-windows](nvm-windows)
 - Ngrx
   - Schematics
     - [Store](NgRx-Schematics-Store)
