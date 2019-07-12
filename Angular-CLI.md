@@ -18,6 +18,29 @@ npx @angular/cli@next new sample-project
 # Which stylesheet format would you like to use? CSS
 ```
 
+## Building with Bazel
+
+https://angular.io/guide/bazel
+
+failed to run ng build with Bazel's opt-in preview on windows 10 1903
+
+https://github.com/angular/angular/issues/31241
+
+https://www.msys2.org/
+
+Did you add the MSYS bin path into PATH and set BAZEL_SH environment variable?
+
+set PATH=C:\msys64\usr\bin;%PATH%
+set BAZEL_SH=C:\msys64\usr\bin\bash.exe
+
+- delete C:\Users\Tim\_bazel_Tim
+
+```sh
+npm install -g @angular/bazel
+ng new bazel1 --collection=@angular/bazel --style=css --routing
+ng build
+```
+
 ## https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81
 
 ```sh
