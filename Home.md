@@ -19,6 +19,13 @@ npm ls --depth=0
 - `/* tslint:disable */`
 - `// tslint:disable:no-submodule-imports`
 
+# Jest
+
+- https://github.com/thymikee/jest-preset-angular
+- https://github.com/just-jeb/angular-builders/tree/master/packages/jest
+
+# Others
+
 - https://github.com/prettier/prettier
 - https://github.com/prettier/prettier-vscode
 - https://nodejs.org/en/
@@ -29,7 +36,7 @@ npm ls --depth=0
 - https://github.com/nrwl/angular-console
 - https://github.com/alexjoverm/tslint-config-prettier
 - https://blog.angularindepth.com/
-- https://github.com/thymikee/jest-preset-angular
+
 - https://vsavkin.com/functional-typescript-316f0e003dc6
 - https://github.com/johnpapa/angular-ngrx-data
 - https://material.angular.io/
@@ -65,6 +72,7 @@ Form Value: {
   "password": ""
 }
 ```
+
 https://github.com/nodejs/node-gyp
 Requires Python 2.7
 https://github.com/felixrieseberg/windows-build-tools
