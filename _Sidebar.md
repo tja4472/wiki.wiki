@@ -3,6 +3,7 @@
   - [Angular](Angular)
   - [Angular CLI](Angular-CLI)
   - [Angular Components](Angular-Components)
+- [Jest](Jest)
 - [npm](Npm)
 - [nvm-windows](nvm-windows)
 - Ngrx

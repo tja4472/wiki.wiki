@@ -5,25 +5,38 @@
 ```sh
 npx jest --testPathPattern=sign-in-form.component.spec.ts
 ```
+
 ```sh
 npx jest --testPathPattern=sign-in-form.component.spec.ts --watch
 ```
+
 ```sh
 npx jest --testNamePattern='Sign In Page'
 ```
+
 ```sh
 npx jest --clearCache
+```
+
+# vscode-jest & ngrx/platform
+
+### settings.json
+
+```json
+{
+  "jest.pathToConfig": "C:\\VSCode\\2019\\git-hub\\platform\\projects\\example-app\\jest.config.js"
+}
 ```
 
 ### jestGlobalMocks.ts
 
 ```ts
-Object.defineProperty(window, "matchMedia", {
+Object.defineProperty(window, 'matchMedia', {
   value: () => ({
     matches: false,
     addListener: () => {},
-    removeListener: () => {}
-  })
+    removeListener: () => {},
+  }),
 });
 ```
 
