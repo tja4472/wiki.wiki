@@ -32,6 +32,101 @@ launch.json
 ]
 ```
 
+## 4. Add Jest Builder
+
+https://github.com/meltedspark/angular-builders/tree/master/packages/jest
+
+### 4.1
+
+```sh
+npm remove karma karma-chrome-launcher karma-coverage-istanbul-reporter karma-jasmine karma-jasmine-html-reporter
+
+rm ./karma.conf.js
+rm ./src/test.ts
+```
+
+### 4.2
+
+```sh
+npm i -D jest @types/jest @angular-builders/jest
+```
+
+### 4.3 Edit tsconfig.spec.json
+
+```json
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/spec"
+  },
+  "files": ["src/polyfills.ts"],
+  "include": ["src/**/*.spec.ts", "src/**/*.d.ts"]
+}
+```
+
+### 4.4 Edit tsconfig.json
+
+```json
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": "./",
+    "outDir": "./dist/out-tsc",
+    "sourceMap": true,
+    "declaration": false,
+    "downlevelIteration": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "importHelpers": true,
+    "target": "es2015",
+    "typeRoots": ["node_modules/@types"],
+    "types": ["jest"],
+    "lib": ["es2018", "dom"]
+  }
+}
+```
+
+### 4.5 Edit angular.json
+
+```json
+"architect": {
+    // ...
+    "test": {
+        "builder": "@angular-builders/jest:run",
+        "options": {}
+    }
+}
+```
+
+### 4.6 Run the tests:
+
+```sh
+ng test
+```
+
+### 4.7 Debug Jest Tests configuration
+
+```json
+{
+    "name": "Debug Jest Tests",
+    "type": "node",
+    "request": "launch",
+    "runtimeArgs": [
+      "--inspect-brk",
+      "${workspaceRoot}/node_modules/@angular/cli/bin/ng",
+      "test",
+      "--runInBand",
+      "--no-cache",
+      "--env=jsdom"
+    ],
+    "console": "integratedTerminal",
+    "internalConsoleOptions": "neverOpen",
+    "port": 9229
+},
+```
+
 ## VS Code Extensions
 
 - [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
