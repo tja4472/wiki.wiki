@@ -13,6 +13,25 @@ ng new ng-app-a --style=css --routing
 ng add @schuchard/prettier --printWidth=80 --tabWidth=2 --semi --arrowParens=always --trailingComma=es5 --singleQuote --lintStaged --formatAllAngularFiles
 ```
 
+## 3. Debug - Launch Chrome configuration
+
+launch.json
+
+```json
+"configurations": [
+    {
+        "type": "chrome",
+        "request": "launch",
+        "name": "Launch Chrome",
+        "url": "http://localhost:4200",
+        "webRoot": "${workspaceFolder}",
+        "sourceMapPathOverrides": {
+          "*": "${webRoot}/*",
+        }
+    }
+]
+```
+
 ## VS Code Extensions
 
 - [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
