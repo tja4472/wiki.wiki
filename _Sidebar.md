@@ -3,7 +3,7 @@
   - [Angular](Angular)
   - [Angular CLI](Angular-CLI)
   - [Angular Components](Angular-Components)
-- [Angular New App](Angular-New_app)
+- [Angular New App](Angular-New-App)
 - [Jest](Jest)
 - [npm](Npm)
 - [nvm-windows](nvm-windows)
