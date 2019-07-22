@@ -105,7 +105,7 @@ npm i -D jest @types/jest @angular-builders/jest
 ng test
 ```
 
-### 4.7 Debug Jest Tests configuration
+### 4.7 Edit launch.json
 
 ```json
 {
@@ -126,7 +126,26 @@ ng test
 },
 ```
 
+# 5 Configure vscode-jest extension
+
+## 5.1 Edit settings.json
+
+```json
+{
+  "jest.pathToJest": "ng test ng-jest-builder"
+}
+```
+
+### 5.2 Create jest.config.js
+
+```js
+module.exports = {
+  testMatch: ['<rootDir>/src/app/**/*.spec.ts'],
+};
+```
+
 ## VS Code Extensions
 
 - [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
+- [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest)
 - [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
