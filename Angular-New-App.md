@@ -15,7 +15,7 @@ ng add @schuchard/prettier --printWidth=80 --tabWidth=2 --semi --arrowParens=alw
 
 ## 3. Debug - Launch Chrome configuration
 
-launch.json
+### 3.1 Edit launch.json
 
 ```json
 "configurations": [
