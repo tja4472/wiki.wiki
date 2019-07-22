@@ -36,7 +36,7 @@ ng add @schuchard/prettier --printWidth=80 --tabWidth=2 --semi --arrowParens=alw
 
 https://github.com/meltedspark/angular-builders/tree/master/packages/jest
 
-### 4.1
+### 4.1 Remove Karma
 
 ```sh
 npm remove karma karma-chrome-launcher karma-coverage-istanbul-reporter karma-jasmine karma-jasmine-html-reporter
@@ -45,7 +45,7 @@ rm ./karma.conf.js
 rm ./src/test.ts
 ```
 
-### 4.2
+### 4.2 Add Jest Builder
 
 ```sh
 npm i -D jest @types/jest @angular-builders/jest
@@ -68,7 +68,6 @@ npm i -D jest @types/jest @angular-builders/jest
 
 ```json
 {
-  "compileOnSave": false,
   "compilerOptions": {
     "baseUrl": "./",
     "outDir": "./dist/out-tsc",
