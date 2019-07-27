@@ -19,16 +19,20 @@ ng add @schuchard/prettier --printWidth=80 --tabWidth=2 --semi --arrowParens=alw
 
 ```json
 "configurations": [
-    {
-        "type": "chrome",
-        "request": "launch",
-        "name": "Launch Chrome",
-        "url": "http://localhost:4200",
-        "webRoot": "${workspaceFolder}",
-        "sourceMapPathOverrides": {
-          "*": "${webRoot}/*",
-        }
-    }
+  {
+    "type": "chrome",
+    "request": "launch",
+    "name": "Launch Chrome",
+    "url": "http://localhost:4200",
+    "webRoot": "${workspaceFolder}",
+    "sourceMapPathOverrides": {
+      "*": "${webRoot}/*"
+    },
+
+    // Set port to avoid 'Cannot connect to runtime process, timeout after 10000 ms' error
+    "port": 4000
+    // "trace": "verbose",
+  }
 ]
 ```
 
