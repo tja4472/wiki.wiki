@@ -4,18 +4,86 @@
 ng new ng-app-a --style=css --routing
 ```
 
-## 2. Add Prettier
-
-- https://github.com/prettier/prettier
-- https://github.com/schuchard/prettier-schematic
+## 2. Install Prettier
 
 ```sh
-ng add @schuchard/prettier --printWidth=80 --tabWidth=2 --semi --arrowParens=always --trailingComma=es5 --singleQuote --lintStaged --formatAllAngularFiles
+npm install --save-dev --save-exact prettier
 ```
 
-## 3. Debug - Launch Chrome configuration
+### 2.1. Edit package.json
 
-### 3.1 Edit launch.json
+```json
+"scripts": {
+  // ...
+  "prettier": "prettier --write \"**/*.{js,json,css,scss,less,md,ts,html,component.html}\"",
+  // ...
+},
+```
+
+### 2.2. Add prettier.config.js
+
+```js
+module.exports = {
+  printWidth: 80,
+  tabWidth: 2,
+  useTabs: false,
+  semi: true,
+  singleQuote: true,
+  trailingComma: 'es5',
+  bracketSpacing: true,
+  jsxBracketSameLine: false,
+  arrowParens: 'always',
+  rangeStart: 0,
+  rangeEnd: Infinity,
+  requirePragma: false,
+  insertPragma: false,
+  proseWrap: 'preserve',
+};
+```
+
+### 2.3. Add .prettierignore
+
+```
+package.json
+dist
+```
+
+## 3. Install husky & lint-staged
+
+### 3.1. Edit package.json
+
+```json
+{
+  "devDependencies": {
+    // ...
+    "husky": "3.0.1",
+    // ...
+    "lint-staged": "9.2.1"
+    // ...
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.{js,json,css,scss,less,md,ts,html,component.html}": [
+      "prettier --write",
+      "git add"
+    ]
+  }
+}
+```
+
+### 3.2. Install
+
+```sh
+npm install
+```
+
+## 4. Add Launch Chrome configuration
+
+### 4.1 Edit launch.json
 
 ```json
 "configurations": [
@@ -36,11 +104,9 @@ ng add @schuchard/prettier --printWidth=80 --tabWidth=2 --semi --arrowParens=alw
 ]
 ```
 
-## 4. Add Jest Builder
+## 5. Install Jest Builder
 
-https://github.com/meltedspark/angular-builders/tree/master/packages/jest
-
-### 4.1 Remove Karma
+### 5.1. Remove Karma
 
 ```sh
 npm remove karma karma-chrome-launcher karma-coverage-istanbul-reporter karma-jasmine karma-jasmine-html-reporter
@@ -49,26 +115,31 @@ rm ./karma.conf.js
 rm ./src/test.ts
 ```
 
-### 4.2 Add Jest Builder
+### 5.2 Install Jest Builder
 
 ```sh
-npm i -D jest @types/jest @angular-builders/jest
+npm install --save-dev --save-exact jest@24.8.0 @types/jest@24.0.15 @angular-builders/jest@8.0.4
 ```
 
-### 4.3 Edit tsconfig.spec.json
+### 5.3 Edit tsconfig.spec.json
+
+Remove `"types"` and `test.ts`.
 
 ```json
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
-    "outDir": "./out-tsc/spec"
+    "outDir": "./out-tsc/spec",
+    "types": ["node"]
   },
   "files": ["src/polyfills.ts"],
   "include": ["src/**/*.spec.ts", "src/**/*.d.ts"]
 }
 ```
 
-### 4.4 Edit tsconfig.json
+### 5.4 Edit tsconfig.json
+
+Add `"types": ["jest"],`.
 
 ```json
 {
@@ -78,7 +149,6 @@ npm i -D jest @types/jest @angular-builders/jest
     "sourceMap": true,
     "declaration": false,
     "downlevelIteration": true,
-    "emitDecoratorMetadata": true,
     "experimentalDecorators": true,
     "module": "esnext",
     "moduleResolution": "node",
@@ -91,7 +161,9 @@ npm i -D jest @types/jest @angular-builders/jest
 }
 ```
 
-### 4.5 Edit angular.json
+? "emitDecoratorMetadata": true,
+
+### 5.5 Edit angular.json
 
 ```json
 "architect": {
@@ -103,13 +175,13 @@ npm i -D jest @types/jest @angular-builders/jest
 }
 ```
 
-### 4.6 Run the tests:
+### 5.6 Run the tests:
 
 ```sh
 ng test
 ```
 
-### 4.7 Edit launch.json
+### 5.7 Edit launch.json
 
 ```json
 {
@@ -130,9 +202,9 @@ ng test
 },
 ```
 
-# 5 Configure vscode-jest extension
+## 6. Configure vscode-jest extension
 
-## 5.1 Edit settings.json
+### 6.1 Edit settings.json
 
 ```json
 {
@@ -140,13 +212,32 @@ ng test
 }
 ```
 
-### 5.2 Create jest.config.js
+### 6.2. Create jest.config.js
 
 ```js
 module.exports = {
   testMatch: ['<rootDir>/src/app/**/*.spec.ts'],
 };
 ```
+
+### 6.3. Edit launch.json
+
+```json
+{
+  "type": "node",
+  "request": "launch",
+  "name": "vscode-jest-tests",
+  "program": "${workspaceFolder}/node_modules/@angular/cli/bin/ng",
+  "args": ["test", "ng-jest-builder", "--runInBand", "--testPathPattern"],
+  "console": "integratedTerminal",
+  "internalConsoleOptions": "neverOpen"
+}
+```
+
+## References
+
+- https://github.com/prettier/prettier
+- https://github.com/meltedspark/angular-builders/tree/master/packages/jest
 
 ## VS Code Extensions
 
