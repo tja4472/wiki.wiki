@@ -119,8 +119,8 @@ npm install
 
 # 4. Jest
 
-- [Jest Builder](#4.1.-Jest-Builder)
-- [Jest Preset](#4.2.-Jest-Preset)
+- [Jest Builder](#41-Jest-Builder)
+- [Jest Preset](#42-Jest-Preset)
 
 ## 4.1. Jest Builder
 
