@@ -11,19 +11,19 @@
 
 # 3. Core
 
-## 1. Create new Angular App
+## 3.1. Create new Angular App
 
 ```sh
 ng new ng-app-a --style=css --routing
 ```
 
-## 2. Install Prettier
+## 3.2. Install Prettier
 
 ```sh
 npm install --save-dev --save-exact prettier
 ```
 
-### 2.1. Edit package.json
+### 3.2.1. Edit package.json
 
 ```json
 "scripts": {
@@ -33,7 +33,7 @@ npm install --save-dev --save-exact prettier
 },
 ```
 
-### 2.2. Add prettier.config.js
+### 3.2.2. Add prettier.config.js
 
 ```js
 module.exports = {
@@ -54,16 +54,16 @@ module.exports = {
 };
 ```
 
-### 2.3. Add .prettierignore
+### 3.2.3. Add .prettierignore
 
 ```
 package.json
 dist
 ```
 
-## 3. Install husky & lint-staged
+## 3.3. Install husky & lint-staged
 
-### 3.1. Edit package.json
+### 3.3.1. Edit package.json
 
 ```json
 {
@@ -88,15 +88,15 @@ dist
 }
 ```
 
-### 3.2. Install
+### 3.3.2. Install
 
 ```sh
 npm install
 ```
 
-## 4. Add Launch Chrome configuration
+## 3.4. Add Launch Chrome configuration
 
-### 4.1 Edit launch.json
+### 3.4.1 Edit launch.json
 
 ```json
 "configurations": [
@@ -135,13 +135,13 @@ rm ./karma.conf.js
 rm ./src/test.ts
 ```
 
-#### 4.1.2 Install Jest Builder
+#### 4.1.1.2 Install Jest Builder
 
 ```sh
 npm install --save-dev --save-exact jest@24.8.0 @types/jest@24.0.15 @angular-builders/jest@8.0.4
 ```
 
-#### 4.1.3 Edit tsconfig.spec.json
+#### 4.1.1.3 Edit tsconfig.spec.json
 
 Remove `"types"` and `test.ts`.
 
@@ -156,7 +156,7 @@ Remove `"types"` and `test.ts`.
 }
 ```
 
-#### 4.1.4 Edit tsconfig.json
+#### 4.1.1.4 Edit tsconfig.json
 
 Add `"types": ["jest"],`.
 
@@ -180,7 +180,7 @@ Add `"types": ["jest"],`.
 }
 ```
 
-#### 4.1.5 Edit angular.json
+#### 4.1.1.5 Edit angular.json
 
 ```json
 "architect": {
@@ -192,13 +192,13 @@ Add `"types": ["jest"],`.
 }
 ```
 
-#### 4.1.6 Run the tests:
+#### 4.1.1.6 Run the tests:
 
 ```sh
 ng test
 ```
 
-#### 4.1.7 Edit launch.json
+#### 4.1.1.7 Edit launch.json
 
 ```json
 {
@@ -219,9 +219,9 @@ ng test
 },
 ```
 
-### 4.2. Configure vscode-jest extension
+### 4.1.2. Configure vscode-jest extension
 
-#### 4.2.1 Edit settings.json
+#### 4.1.2.1 Edit settings.json
 
 ```json
 {
@@ -229,7 +229,7 @@ ng test
 }
 ```
 
-#### 4.2.2. Create jest.config.js
+#### 4.1.2.2. Create jest.config.js
 
 ```js
 module.exports = {
@@ -237,7 +237,7 @@ module.exports = {
 };
 ```
 
-#### 4.2.3. Edit launch.json
+#### 4.1.2.3. Edit launch.json
 
 ```json
 {
