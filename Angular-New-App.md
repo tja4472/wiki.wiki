@@ -1,3 +1,16 @@
+# 1. References
+
+- https://github.com/prettier/prettier
+- https://github.com/meltedspark/angular-builders/tree/master/packages/jest
+
+# 2. VS Code Extensions
+
+- [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
+- [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest)
+- [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+
+# 3. Core
+
 ## 1. Create new Angular App
 
 ```sh
@@ -104,9 +117,16 @@ npm install
 ]
 ```
 
-## 5. Install Jest Builder
+# 4. Jest
 
-### 5.1. Remove Karma
+- [Jest Builder](#4.1.-Jest-Builder)
+- [Jest Preset](#4.2.-Jest-Preset)
+
+## 4.1. Jest Builder
+
+### 4.1.1 Install Jest Builder
+
+#### 4.1.1.1 Remove Karma
 
 ```sh
 npm remove karma karma-chrome-launcher karma-coverage-istanbul-reporter karma-jasmine karma-jasmine-html-reporter
@@ -115,13 +135,13 @@ rm ./karma.conf.js
 rm ./src/test.ts
 ```
 
-### 5.2 Install Jest Builder
+#### 4.1.2 Install Jest Builder
 
 ```sh
 npm install --save-dev --save-exact jest@24.8.0 @types/jest@24.0.15 @angular-builders/jest@8.0.4
 ```
 
-### 5.3 Edit tsconfig.spec.json
+#### 4.1.3 Edit tsconfig.spec.json
 
 Remove `"types"` and `test.ts`.
 
@@ -136,7 +156,7 @@ Remove `"types"` and `test.ts`.
 }
 ```
 
-### 5.4 Edit tsconfig.json
+#### 4.1.4 Edit tsconfig.json
 
 Add `"types": ["jest"],`.
 
@@ -160,9 +180,7 @@ Add `"types": ["jest"],`.
 }
 ```
 
-? "emitDecoratorMetadata": true,
-
-### 5.5 Edit angular.json
+#### 4.1.5 Edit angular.json
 
 ```json
 "architect": {
@@ -174,13 +192,13 @@ Add `"types": ["jest"],`.
 }
 ```
 
-### 5.6 Run the tests:
+#### 4.1.6 Run the tests:
 
 ```sh
 ng test
 ```
 
-### 5.7 Edit launch.json
+#### 4.1.7 Edit launch.json
 
 ```json
 {
@@ -201,9 +219,9 @@ ng test
 },
 ```
 
-## 6. Configure vscode-jest extension
+### 4.2. Configure vscode-jest extension
 
-### 6.1 Edit settings.json
+#### 4.2.1 Edit settings.json
 
 ```json
 {
@@ -211,7 +229,7 @@ ng test
 }
 ```
 
-### 6.2. Create jest.config.js
+#### 4.2.2. Create jest.config.js
 
 ```js
 module.exports = {
@@ -219,7 +237,7 @@ module.exports = {
 };
 ```
 
-### 6.3. Edit launch.json
+#### 4.2.3. Edit launch.json
 
 ```json
 {
@@ -233,13 +251,8 @@ module.exports = {
 }
 ```
 
-## References
+## 4.2. Jest Preset
 
-- https://github.com/prettier/prettier
-- https://github.com/meltedspark/angular-builders/tree/master/packages/jest
+### 4.2.1 Install Jest Preset
 
-## VS Code Extensions
-
-- [Debugger for Chrome](https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
-- [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest)
-- [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+#### 4.2.1.1 Remove Karma
