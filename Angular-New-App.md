@@ -110,11 +110,6 @@ npm install
     "url": "http://localhost:4200",
     "webRoot": "${workspaceFolder}",
 
-    // sourceMapPathOverrides: may not be needed "@angular-devkit/build-angular": "0.801.3  "
-    "sourceMapPathOverrides": {
-      "*": "${webRoot}/*"
-    },
-
     // Set port to avoid 'Cannot connect to runtime process, timeout after 10000 ms' error
     "port": 4000
     // "trace": "verbose",
