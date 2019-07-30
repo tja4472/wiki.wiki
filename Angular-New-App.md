@@ -3,6 +3,8 @@
 - https://github.com/prettier/prettier
 - https://github.com/meltedspark/angular-builders/tree/master/packages/jest
 - https://github.com/thymikee/jest-preset-angular
+- https://github.com/typicode/husky
+- https://github.com/okonet/lint-staged
 
 # 2. VS Code Extensions
 
