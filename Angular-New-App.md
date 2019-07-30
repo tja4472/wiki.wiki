@@ -2,6 +2,7 @@
 
 - https://github.com/prettier/prettier
 - https://github.com/meltedspark/angular-builders/tree/master/packages/jest
+- https://github.com/thymikee/jest-preset-angular
 
 # 2. VS Code Extensions
 
