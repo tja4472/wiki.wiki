@@ -18,6 +18,13 @@ npx @angular/cli@next new sample-project
 # Which stylesheet format would you like to use? CSS
 ```
 
+```sh
+npx @angular/cli@8.3.0-next.0 new sample-project
+
+# Would you like to add Angular routing? Yes
+# Which stylesheet format would you like to use? CSS
+```
+
 ## Building with Bazel
 
 https://angular.io/guide/bazel
