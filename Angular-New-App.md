@@ -22,11 +22,13 @@ ng new ng-app-a --style=css --routing
 
 ## 3.2. Install Prettier
 
+### 3.2.1. Install
+
 ```sh
 npm install --save-dev --save-exact prettier@1.18.2
 ```
 
-### 3.2.1. Edit package.json
+### 3.2.2. Edit package.json
 
 ```json
 "scripts": {
@@ -36,7 +38,7 @@ npm install --save-dev --save-exact prettier@1.18.2
 },
 ```
 
-### 3.2.2. Add prettier.config.js
+### 3.2.3. Add prettier.config.js
 
 ```js
 module.exports = {
@@ -57,7 +59,7 @@ module.exports = {
 };
 ```
 
-### 3.2.3. Add .prettierignore
+### 3.2.4. Add .prettierignore
 
 ```
 package.json
@@ -74,7 +76,7 @@ dist
     // ...
     "husky": "3.0.3",
     // ...
-    "lint-staged": "9.2.1",
+    "lint-staged": "9.2.1"
     // ...
   },
   "husky": {
