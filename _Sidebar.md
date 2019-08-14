@@ -7,6 +7,6 @@
 - [Jest](Jest)
 - [npm](Npm)
 - [nvm-windows](nvm-windows)
-- Ngrx
+- [Ngrx](NgRx)
   - Schematics
     - [Store](NgRx-Schematics-Store)
