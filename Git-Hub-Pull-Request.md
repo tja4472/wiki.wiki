@@ -42,6 +42,13 @@
 4. `git merge upstream/master`
 5. `git push origin master`
 
+## Rewriting the most recent commit message
+
+https://help.github.com/en/articles/changing-a-commit-message
+
+1. git commit --amend
+2. git push origin --force
+
 ## Rebase branch using merge.
 
 1. Open project in vscode.
@@ -104,7 +111,9 @@ git rebase master
              /
 D---E---F---G master
 ```
+
 ## Reset to commit 0f322b3
+
 https://samwize.com/2014/01/15/how-to-remove-a-commit-that-is-already-pushed-to-github/
 git checkout .......
 git reset 0f322b3 --hard

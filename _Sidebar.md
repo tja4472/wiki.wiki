@@ -4,6 +4,7 @@
   - [Angular CLI](Angular-CLI)
   - [Angular Components](Angular-Components)
 - [Angular New App](Angular-New-App)
+- [GitHub Pull Request](Git-Hub-Pull-Request)
 - [Jest](Jest)
 - [npm](Npm)
 - [nvm-windows](nvm-windows)
