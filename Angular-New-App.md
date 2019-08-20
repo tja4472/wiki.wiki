@@ -74,9 +74,9 @@ dist
 {
   "devDependencies": {
     // ...
-    "husky": "3.0.3",
+    "husky": "3.0.4",
     // ...
-    "lint-staged": "9.2.1"
+    "lint-staged": "9.2.3"
     // ...
   },
   "husky": {
