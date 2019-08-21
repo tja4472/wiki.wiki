@@ -4,6 +4,8 @@
   - [Angular CLI](Angular-CLI)
   - [Angular Components](Angular-Components)
 - [Angular New App](Angular-New-App)
+  - [Jest Builder](Angular-New-App-Jest-Builder)
+  - [Jest Preset](Angular-New-App-Jest-Preset)
 - [GitHub Pull Request](Git-Hub-Pull-Request)
 - [Jest](Jest)
 - [npm](Npm)
