@@ -119,9 +119,21 @@ npm install
 ]
 ```
 
-## 3.5. Update tslint.json
+## 3.5. Update tslint
 
-### 3.5.1 ordered-imports
+### 3.5.1. Update package.json
+
+```json
+"devDependencies": {
+  // ...
+  "tslint": "5.19.0",
+  // ...
+},
+```
+
+### 3.5.2. Update tslint.json
+
+#### 3.5.2.1 Update ordered-imports
 
 ```json
 "ordered-imports": [
@@ -146,3 +158,5 @@ npm install
   }
 ]
 ```
+
+#### 3.5.2.2 Remove `no-use-before-declare`
