@@ -9,6 +9,11 @@
 npm install -g @angular/cli
 ```
 
+## Differences
+
+- [Angular CLI diff](https://github.com/cexbrayat/angular-cli-diff)
+- [8.2.2 - 8.3.0](https://github.com/cexbrayat/angular-cli-diff/compare/8.2.2...8.3.0https://github.com/cexbrayat/angular-cli-diff/compare/8.2.2...8.3.0)
+
 ## Use next version to create a new workspace and an initial Angular app.
 
 ```sh
@@ -40,7 +45,7 @@ Did you add the MSYS bin path into PATH and set BAZEL_SH environment variable?
 set PATH=C:\msys64\usr\bin;%PATH%
 set BAZEL_SH=C:\msys64\usr\bin\bash.exe
 
-- delete C:\Users\Tim\_bazel_Tim
+- delete C:\Users\Tim_bazel_Tim
 
 ```sh
 npm install -g @angular/bazel
