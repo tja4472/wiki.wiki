@@ -12,7 +12,7 @@ npm install -g @angular/cli
 ## Differences
 
 - [Angular CLI diff](https://github.com/cexbrayat/angular-cli-diff)
-- [8.2.2 - 8.3.0](https://github.com/cexbrayat/angular-cli-diff/compare/8.2.2...8.3.0https://github.com/cexbrayat/angular-cli-diff/compare/8.2.2...8.3.0)
+- [8.2.2 - 8.3.0](https://github.com/cexbrayat/angular-cli-diff/compare/8.2.2...8.3.0)
 
 ## Use next version to create a new workspace and an initial Angular app.
 
