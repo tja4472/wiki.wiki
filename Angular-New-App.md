@@ -160,3 +160,29 @@ npm install
 ```
 
 #### 3.5.2.2 Remove `no-use-before-declare`
+
+### 3.5.3. Install tslint-config-prettier
+
+#### 3.5.3.1. Install
+
+```sh
+npm install --save-dev --save-exact tslint-config-prettier@1.18.0
+```
+
+#### 3.5.3.1. Update tslint.json
+
+```json
+{
+  "extends": ["tslint:recommended", "tslint-config-prettier"]
+  // ...
+}
+```
+
+#### 3.5.3.2. Update package.json
+
+```json
+"scripts": {
+  // ...
+  "tslint-check": "tslint-config-prettier-check ./tslint.json"
+},
+```
