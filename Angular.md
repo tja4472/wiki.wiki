@@ -2,6 +2,7 @@
 - [GitHub](https://github.com/angular/angular)
 - [Issues](https://github.com/angular/angular/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - [Changelog](https://github.com/angular/angular/blob/master/CHANGELOG.md)
+- [Stack Overflow](https://stackoverflow.com/questions/tagged/angular?tab=Active)
 - [NgModules](https://angular.io/guide/ngmodules)
 - [Routing & Navigation](https://angular.io/guide/router)
 - [Testing](https://angular.io/guide/testing)
