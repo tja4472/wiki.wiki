@@ -2,6 +2,7 @@
 - [Angular CLI- old](https://cli.angular.io/)
 - [Issues](https://github.com/angular/angular-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - [Releases](https://github.com/angular/angular-cli/releases)
+- [Stack Overflow](https://stackoverflow.com/questions/tagged/angular-cli?tab=Active)
 
 ## Install globally using npm
 
