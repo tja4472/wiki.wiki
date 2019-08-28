@@ -9,7 +9,7 @@
 - [GitHub Pull Request](Git-Hub-Pull-Request)
 - Ionic
   - [Ionic](Ionic)
-  - [Ionic](Ionic-CLI)
+  - [Ionic CLI](Ionic-CLI)
 - [Jest](Jest)
 - [npm](Npm)
 - [nvm-windows](nvm-windows)

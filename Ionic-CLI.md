@@ -4,18 +4,10 @@
 - [Docs](https://ionicframework.com/docs/cli/)
 - [Cli Change Log](https://github.com/ionic-team/ionic-cli/blob/master/packages/ionic/CHANGELOG.md)
 
-```bash
+```sh
 npm install -g ionic
 ```
 
-Enable the angular project type(still needed in beta?):
-
-```bash
-ionic config set -g features.project-angular true
-```
-
-Ionic Angular v4+
-
-```bash
+```sh
 ionic start project-name sidemenu
 ```
