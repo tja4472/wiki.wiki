@@ -83,3 +83,14 @@ const effect$: Observable<FooSuccess | FooError> = actions$.pipe(
   )
 );
 ```
+
+### withLatestFrom
+
+```ts
+@Effect() someEffect$ = this.actions$
+    .ofType(SOME_TYPE)
+    .withLatestFrom(someSelector)
+    .map(([action: Action, theThingReturnedByYourSelector]) => {
+      // Have fun...
+    });
+```
