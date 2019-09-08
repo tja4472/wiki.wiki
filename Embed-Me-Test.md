@@ -2,6 +2,10 @@
 npx embedme Embed-Me-Test.md
 ```
 
+## References
+
+- https://github.com/zakhenry/embedme
+
 ## Results
 
 ```ts
