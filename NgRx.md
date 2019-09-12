@@ -94,3 +94,16 @@ const effect$: Observable<FooSuccess | FooError> = actions$.pipe(
       // Have fun...
     });
 ```
+
+```ts
+import * as authSelector from '../app/auth/auth.selector';
+
+@Effect({ dispatch: false })
+save$ = this.actions$.pipe(
+  ofType<Save>(TodoListsActionTypes.Save),
+  withLatestFrom(this.store.select(authSelector.getUserId)),
+  tap(([action, userId]) => {
+    this.dataService.save(action.payload, userId);
+  }),
+);
+```
