@@ -107,3 +107,13 @@ save$ = this.actions$.pipe(
   }),
 );
 ```
+
+### If using selectors, no need for type
+
+- https://stackoverflow.com/questions/57889620/what-is-the-difference-when-using-feature-state-or-root-state-for-the-store-in-a
+
+```ts
+constructor(
+  private store: Store<any>,
+) {}
+```
