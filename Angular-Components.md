@@ -1,5 +1,6 @@
 - [Home](https://material.angular.io/)
 - [Github](https://github.com/angular/components)
+- [Stack Overflow](https://stackoverflow.com/questions/tagged/angular-material2?tab=Active)
 
 # ng add @angular/material
 
