@@ -117,3 +117,12 @@ constructor(
   private store: Store<any>,
 ) {}
 ```
+
+### Use the right RxJS operator in effects
+
+- If effect can be cancelled, use `switchMap`
+  - Use cases: typeaheads, autocomplete
+- If effect should always keep the same order, use `concatMap`
+  - Use cases: file uploads
+- If effect doesn't need to keep the same order, use `mergeMap`
+  - Use cases: logging requests
