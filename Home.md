@@ -14,6 +14,10 @@ npx ng update @angular/cli
 npm ls --depth=0
 ```
 
+# Remove folder from tracking
+
+- `git rm --cached src/environments/ -r`
+
 # TSLint
 
 - `/* tslint:disable */`
@@ -73,6 +77,17 @@ Form Value: {
 }
 ```
 
-https://github.com/nodejs/node-gyp
-Requires Python 2.7
-https://github.com/felixrieseberg/windows-build-tools
+## Tell git to ignore all files and folders in a folder
+
+Add file `.gitignore` containing
+
+```sh
+# Ignore all files and folders except .gitignore
+*
+*/
+!.gitignore
+```
+
+- https://github.com/nodejs/node-gyp
+  Requires Python 2.7
+- https://github.com/felixrieseberg/windows-build-tools
