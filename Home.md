@@ -39,7 +39,7 @@ npm ls --depth=0
 - https://stackblitz.com/edit/angular-nx-ngrx-facade-demo
 - https://github.com/nrwl/angular-console
 - https://github.com/alexjoverm/tslint-config-prettier
-- https://blog.angularindepth.com/latest
+- https://indepth.dev/
 
 - https://vsavkin.com/functional-typescript-316f0e003dc6
 - https://github.com/johnpapa/angular-ngrx-data
