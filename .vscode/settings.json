@@ -2,6 +2,8 @@
     "peacock.color": "#490479",
     "workbench.colorCustomizations": {
         "activityBar.background": "#6706aa",
+        "activityBar.activeBackground": "#6706aa",
+        "activityBar.activeBorder": "#000000",
         "activityBar.foreground": "#e7e7e7",
         "activityBar.inactiveForeground": "#e7e7e799",
         "activityBarBadge.background": "#000000",

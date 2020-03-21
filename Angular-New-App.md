@@ -17,7 +17,7 @@
 ## 3.1. Create new Angular App
 
 ```sh
-ng new ng-app-a --style=css --routing
+ng new ng-app-a --style=css --routing --strict
 ```
 
 ## 3.2. Install Prettier
