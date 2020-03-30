@@ -14,6 +14,7 @@
 - [npm](Npm)
 - [nvm-windows](nvm-windows)
 - [Ngrx](NgRx)
+  - [Testing](NgRx-Testing)
   - [withLatestFrom](NgRx-WithLatestFrom)
   - Schematics
     - [Store](NgRx-Schematics-Store)
