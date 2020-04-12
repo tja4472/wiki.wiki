@@ -20,3 +20,5 @@
     - [Store](NgRx-Schematics-Store)
 - [Rxjs](RxJs)
 - [RegEx](RegEx)
+- Vs Code
+  - [Settings](VsCode-Settings)
