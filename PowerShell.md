@@ -11,3 +11,12 @@ get-childitem Env:computername
 # ----                           -----
 # COMPUTERNAME                   LAPTOP-B0ELNLEU
 ```
+
+# Run batch file
+
+```sh
+PS C:\VSCode\2020\temp> .\test.bat
+
+# 'C:\VSCode\2020\temp>echo 'ddddd'
+# 'ddddd'
+```
