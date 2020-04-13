@@ -2,7 +2,7 @@ https://github.com/coreybutler/nvm-windows
 
 ## Update npm
 
-- [Batch File](Batch-Files)
+- [Batch File - updateNpm.bat](Batch-Files)
 
 ```sh
 npm i -g npm@6.9.1-next.0
