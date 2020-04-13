@@ -18,6 +18,7 @@
   - [withLatestFrom](NgRx-WithLatestFrom)
   - Schematics
     - [Store](NgRx-Schematics-Store)
+- [PowerShell](PowerShell)
 - [Rxjs](RxJs)
 - [RegEx](RegEx)
 - Vs Code
