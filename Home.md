@@ -30,6 +30,7 @@ npm ls --depth=0
 
 # Others
 
+- https://www.smashingmagazine.com/articles/
 - https://github.com/prettier/prettier
 - https://github.com/prettier/prettier-vscode
 - https://nodejs.org/en/
