@@ -5,9 +5,9 @@
 - [Cli Change Log](https://github.com/ionic-team/ionic-cli/blob/master/packages/ionic/CHANGELOG.md)
 
 ```sh
-npm install -g ionic
+npm install -g @ionic/cli
 ```
 
 ```sh
-ionic start project-name sidemenu
+ionic start project-name sidemenu --type=angular
 ```
