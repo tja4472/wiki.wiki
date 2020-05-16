@@ -12,10 +12,30 @@ https://npm.community/t/npm-outdated-throw-an-error-cannot-read-property-length-
 npm i -g npm@6.9.1-next.0
 ```
 
-## npm cache verify
+## cache
+
+- https://docs.npmjs.com/cli/cache.html
+
+### clean
+
+```
+npm cache clean --force
+```
+
+### verify
 
 ```
 npm cache verify
+```
+
+## npm ci
+
+Install a project with a clean slate.
+
+- https://docs.npmjs.com/cli/ci.html
+
+```
+npm ci
 ```
 
 ## AA
