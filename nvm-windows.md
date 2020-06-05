@@ -5,6 +5,12 @@ https://github.com/coreybutler/nvm-windows
 - [Batch File - updateNpm.bat](Batch-Files)
 
 ```sh
+# powershell
+# C:\VSCode\2020\git-hub-tim\wiki.wiki\batch-files
+.\updateNpm latest
+```
+
+```sh
 npm i -g npm@6.9.1-next.0
 ```
 
