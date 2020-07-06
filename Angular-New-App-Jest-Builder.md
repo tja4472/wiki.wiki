@@ -12,45 +12,39 @@ rm ./src/test.ts
 ## 1.2. Install Jest Builder
 
 ```sh
-npm install --save-dev --save-exact jest@24.8.0 @types/jest@24.0.16 @angular-builders/jest@8.0.4
+npm install --save-dev --save-exact jest @types/jest @angular-builders/jest
 ```
 
 ### 1.2.1. Edit tsconfig.spec.json
 
-Remove `"types"` and `test.ts`.
+- Replace `jasmine` in `types` array with `jest`.
+- Remove `test.ts` entry from `files` array.
 
 ```json
 {
-  "extends": "./tsconfig.json",
+  "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "outDir": "./out-tsc/spec"
+    "outDir": "./out-tsc/spec",
+    "types": ["jest"]
   },
   "files": ["src/polyfills.ts"],
   "include": ["src/**/*.spec.ts", "src/**/*.d.ts"]
 }
 ```
 
-### 1.2.2. Edit tsconfig.json
+### 1.2.2. Edit tsconfig.app.json
 
-Add `"types": ["jest"],`.
+- Add `jest` to `types` array.
 
 ```json
 {
+  "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "baseUrl": "./",
-    "outDir": "./dist/out-tsc",
-    "sourceMap": true,
-    "declaration": false,
-    "downlevelIteration": true,
-    "experimentalDecorators": true,
-    "module": "esnext",
-    "moduleResolution": "node",
-    "importHelpers": true,
-    "target": "es2015",
-    "typeRoots": ["node_modules/@types"],
-    "types": ["jest"],
-    "lib": ["es2018", "dom"]
-  }
+    "outDir": "./out-tsc/app",
+    "types": ["jest"]
+  },
+  "files": ["src/main.ts", "src/polyfills.ts"],
+  "include": ["src/**/*.d.ts"]
 }
 ```
 
@@ -72,7 +66,9 @@ Add `"types": ["jest"],`.
 ng test
 ```
 
-### 1.2.5. Edit launch.json
+### 1.2.5. Debug Jest Tests
+
+Edit .vscode/launch.json
 
 ```json
 {
@@ -95,11 +91,12 @@ ng test
 
 # 2. Configure vscode-jest extension
 
-## 2.1. Edit settings.json
+## 2.1. Edit .vscode/settings.json
 
 ```json
 {
-  "jest.pathToJest": "ng test ng-jest-builder"
+  "jest.pathToJest": "ng test",
+  "jest.enableInlineErrorMessages": true
 }
 ```
 
@@ -111,16 +108,24 @@ module.exports = {
 };
 ```
 
-## 2.3. Edit launch.json
+## 2.3. Edit .vscode/launch.json
 
 ```json
 {
+  "name": "vscode-jest-tests",
   "type": "node",
   "request": "launch",
-  "name": "vscode-jest-tests",
   "program": "${workspaceFolder}/node_modules/@angular/cli/bin/ng",
-  "args": ["test", "ng-jest-builder", "--runInBand", "--testPathPattern"],
+  "args": ["test", "--runInBand", "--testPathPattern"],
   "console": "integratedTerminal",
   "internalConsoleOptions": "neverOpen"
 }
 ```
+
+# References
+
+- [Jest Builder](https://github.com/just-jeb/angular-builders/tree/master/packages/jest)
+- [jest-preset-angular](https://github.com/thymikee/jest-preset-angular)
+- [vscode-jest](https://github.com/jest-community/vscode-jest)
+- [Jest GitHub](https://github.com/facebook/jest)
+- [Jest](https://jestjs.io/)
