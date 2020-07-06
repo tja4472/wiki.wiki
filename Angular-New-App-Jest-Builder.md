@@ -15,7 +15,21 @@ rm ./src/test.ts
 npm install --save-dev --save-exact jest @types/jest @angular-builders/jest
 ```
 
-### 1.2.1. Edit tsconfig.spec.json
+### 1.2.1. Edit tsconfig.base.json
+
+- Add `esModuleInterop`.
+
+```json
+{
+  "compilerOptions": {
+    // ....
+    "esModuleInterop": true
+    // ...
+  }
+}
+```
+
+### 1.2.2. Edit tsconfig.spec.json
 
 - Replace `jasmine` in `types` array with `jest`.
 - Remove `test.ts` entry from `files` array.
@@ -32,7 +46,7 @@ npm install --save-dev --save-exact jest @types/jest @angular-builders/jest
 }
 ```
 
-### 1.2.2. Edit tsconfig.app.json
+### 1.2.3. Edit tsconfig.app.json
 
 - Add `jest` to `types` array.
 
@@ -48,7 +62,7 @@ npm install --save-dev --save-exact jest @types/jest @angular-builders/jest
 }
 ```
 
-### 1.2.3. Edit angular.json
+### 1.2.4. Edit angular.json
 
 ```json
 "architect": {
@@ -60,13 +74,13 @@ npm install --save-dev --save-exact jest @types/jest @angular-builders/jest
 }
 ```
 
-### 1.2.4. Run the tests:
+### 1.2.5. Run the tests:
 
 ```sh
 ng test
 ```
 
-### 1.2.5. Debug Jest Tests
+### 1.2.6. Debug Jest Tests
 
 Edit .vscode/launch.json
 
