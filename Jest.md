@@ -52,3 +52,6 @@ Object.defineProperty(window, 'matchMedia', {
     "transformIgnorePatterns": ["<rootDir>/node_modules/(?!@ngrx|@ionic-native|@ionic).+(js|jsx)$"]
   }
 ```
+After upgrade Angular to v8: Can't resolve all parameters for Component: (?)
+
+https://github.com/thymikee/jest-preset-angular/issues/288
