@@ -20,6 +20,7 @@
   - Schematics
     - [Store](NgRx-Schematics-Store)
 - [PowerShell](PowerShell)
+- [Prettier](Prettier)
 - [Rxjs](RxJs)
 - [RegEx](RegEx)
 - Vs Code

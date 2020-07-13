@@ -4,18 +4,43 @@
 
 `npm install --save-dev --save-exact tslint-config-prettier`
 
-### Create .prettierrc file
+### prettier.config.js
 
-```json
-{
-  "singleQuote": true,
-  "trailingComma": "es5",
-  "requirePragma": false,
-  "arrowParens": "always"
-}
+```js
+module.exports = {
+  printWidth: 80,
+  tabWidth: 2,
+  useTabs: false,
+  semi: true,
+  singleQuote: true,
+  trailingComma: 'es5',
+  bracketSpacing: true,
+  jsxBracketSameLine: false,
+  arrowParens: 'always',
+  rangeStart: 0,
+  rangeEnd: Infinity,
+  requirePragma: false,
+  insertPragma: false,
+  proseWrap: 'preserve',
+  endOfLine: 'auto',
+};
+```
+
+### .prettierignore
+
+```
+package.json
+package-lock.json
+dist
 ```
 
 ### Add scripts to package.json
+
+```json
+"prettier:write": "prettier --write \"**/*.{js,json,css,scss,less,md,ts,html,component.html}\"",
+```
+
+old
 
 ```json
 "prettier:list": "prettier --list-different \"./{e2e,src}/**/*.{scss,ts}\" || ECHO .",
