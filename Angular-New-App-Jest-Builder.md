@@ -109,7 +109,8 @@ Edit .vscode/launch.json
 
 ```json
 {
-  "jest.pathToJest": "ng test",
+  "jest.pathToJest": "npm test --",
+  "jest.autoEnable": false,
   "jest.enableInlineErrorMessages": true
 }
 ```
