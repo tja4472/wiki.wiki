@@ -115,6 +115,8 @@ Edit .vscode/launch.json
 }
 ```
 
+`"jest.pathToJest": "npm test --"` uses the local script.
+
 ## 2.2. Create jest.config.js
 
 ```js
