@@ -2,6 +2,10 @@ Welcome to the wiki wiki!
 
 [This Wiki](https://github.com/tja4472/wiki/wiki)
 
+```sh
+yarn install --network-timeout 999999
+```
+
 ```bash
 npx ng update
 ```
