@@ -5,6 +5,7 @@ Welcome to the wiki wiki!
 ```sh
 yarn install --network-timeout 999999
 yarn cache clean
+yarn cache dir
 ```
 
 ```bash
