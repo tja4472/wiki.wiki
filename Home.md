@@ -62,6 +62,7 @@ npm ls --depth=0
 - https://itnext.io/
 - https://github.com/AnthonyNahas/ngx-auth-firebaseui
 - https://github.com/coreybutler/nvm-windows
+- https://effectivetypescript.com/
 
 ## Inspect the value of an object in your Angular components
 
