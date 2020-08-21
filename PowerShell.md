@@ -20,3 +20,11 @@ PS C:\VSCode\2020\temp> .\test.bat
 # 'C:\VSCode\2020\temp>echo 'ddddd'
 # 'ddddd'
 ```
+
+# Delete a Single File or Folder
+
+```sh
+Remove-Item –path c:\testfolder –recurse
+```
+
+May need -force
