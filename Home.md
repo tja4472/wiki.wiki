@@ -29,6 +29,12 @@ npm ls --depth=0
 - `/* tslint:disable */`
 - `// tslint:disable:no-submodule-imports`
 
+# Cypress
+
+- https://www.cypress.io/
+- https://github.com/cypress-io/cypress
+- https://github.com/cypress-io/cypress-realworld-app
+
 # Jest
 
 - https://github.com/thymikee/jest-preset-angular
@@ -52,7 +58,7 @@ npm ls --depth=0
 - https://github.com/johnpapa/angular-ngrx-data
 - https://material.angular.io/
 - https://github.com/tomastrajan/angular-ngrx-material-starter
-- https://www.cypress.io/
+
 - https://www.regular-expressions.info/tutorial.html
 - https://gitforwindows.org/
 - https://www.protractortest.org/
