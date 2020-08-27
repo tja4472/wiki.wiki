@@ -19,6 +19,7 @@
   - [withLatestFrom](NgRx-WithLatestFrom)
   - Schematics
     - [Store](NgRx-Schematics-Store)
+- [Nrwl](Nrwl)    
 - [PowerShell](PowerShell)
 - [Prettier](Prettier)
 - [Rxjs](RxJs)
