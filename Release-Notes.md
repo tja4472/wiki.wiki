@@ -8,6 +8,6 @@
 - [firebase-admin](https://github.com/firebase/firebase-admin-node/releases)
 - [firebase-tools](https://github.com/firebase/firebase-tools/releases)
 - [rxjs](https://github.com/ReactiveX/rxjs/blob/master/CHANGELOG.md)
-- [tslib]{https://github.com/microsoft/tslib/releases}
+- [tslib](https://github.com/microsoft/tslib/releases)
 - [typescript](https://github.com/microsoft/TypeScript/releases)
 - [zone.js](https://github.com/angular/angular/blob/master/packages/zone.js/CHANGELOG.md)
