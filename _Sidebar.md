@@ -19,10 +19,11 @@
   - [withLatestFrom](NgRx-WithLatestFrom)
   - Schematics
     - [Store](NgRx-Schematics-Store)
-- [Nrwl](Nrwl)    
+- [Nrwl](Nrwl)
 - [PowerShell](PowerShell)
 - [Prettier](Prettier)
 - [Rxjs](RxJs)
 - [RegEx](RegEx)
+- [Release Notes](Release-Notes)
 - Vs Code
   - [Settings](VsCode-Settings)
