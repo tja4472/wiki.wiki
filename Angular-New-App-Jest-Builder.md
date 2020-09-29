@@ -139,6 +139,21 @@ module.exports = {
 }
 ```
 
+# Other Stuff
+
+## Select jest config file.
+
+```js
+// jest-emulator.config.js
+module.exports = {
+  testMatch: ['<rootDir>/src/**/**.emul.ts'],
+};
+```
+
+```json
+"test-emulator": "ng test --configPath=jest-emulator.config.js",
+```
+
 # References
 
 - [Jest Builder](https://github.com/just-jeb/angular-builders/tree/master/packages/jest)
