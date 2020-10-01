@@ -11,6 +11,7 @@
 - Ionic
   - [Ionic](Ionic)
   - [Ionic CLI](Ionic-CLI)
+- [Jasmine](Jasmine)
 - [Jest](Jest)
 - [npm](Npm)
 - [nvm-windows](nvm-windows)
