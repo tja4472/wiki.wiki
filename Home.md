@@ -42,6 +42,7 @@ npm ls --depth=0
 
 # Others
 
+- [TypeScript](https://www.typescriptlang.org/)
 - https://www.smashingmagazine.com/articles/
 - https://github.com/prettier/prettier
 - https://github.com/prettier/prettier-vscode
