@@ -1,3 +1,5 @@
+. https://nx.dev/
+
 # Create Angular workspace and app
 
 ```sh

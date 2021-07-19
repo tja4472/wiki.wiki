@@ -14,8 +14,6 @@
         "titleBar.inactiveForeground": "#e7e7e799",
         "statusBar.background": "#490479",
         "statusBarItem.hoverBackground": "#6706aa",
-        "statusBar.foreground": "#e7e7e7",
-        "statusBar.border": "#490479",
-        "titleBar.border": "#490479"
+        "statusBar.foreground": "#e7e7e7"
     }
 }
