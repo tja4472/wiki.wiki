@@ -29,6 +29,10 @@ https://support.microsoft.com/en-us/topic/use-the-system-file-checker-tool-to-re
 
 https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
 
+```sh
+git config --global --list
+```
+
 Windows
 
 ```sh
