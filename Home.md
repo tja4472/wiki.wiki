@@ -20,6 +20,27 @@ npx ng update @angular/cli
 npm ls --depth=0
 ```
 
+https://support.microsoft.com/en-us/topic/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files-79aa86cb-ca52-166a-92a3-966e85d4094e
+
+1. DISM.exe /Online /Cleanup-image /Restorehealth
+1. sfc /scannow
+
+# Windows & Ubuntu
+
+https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration
+
+Windows
+
+```sh
+git config --global core.autocrlf true
+```
+
+Ubuntu
+
+```sh
+git config --global core.autocrlf input
+```
+
 # Remove folder from tracking
 
 - `git rm --cached src/environments/ -r`
