@@ -12,6 +12,19 @@ https://npm.community/t/npm-outdated-throw-an-error-cannot-read-property-length-
 npm i -g npm@6.9.1-next.0
 ```
 
+Deleting these files from the command-line should be MUCH quicker:
+
+- PowerShell: 
+```ps
+rm node_modules -force -recurse
+```
+
+- Cmd: 
+
+```sh
+del /s /f node_modules
+```
+
 ## cache
 
 - https://docs.npmjs.com/cli/cache.html
