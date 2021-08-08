@@ -1,6 +1,7 @@
 - [Website](#website)
 - [Install Nx globally](#install-nx-globally)
 - [Create workspace with an Angular app](#create-workspace-with-an-angular-app)
+- [Firebase Notes](#firebase-notes)
 - [@nxtend/firebase](#nxtendfirebase)
 - [cypress-firebase](#cypress-firebase)
 - [aaaaa](#aaaaa)
@@ -33,6 +34,12 @@ npm install nx --global
 npx create-nx-workspace@latest myWorkspace --preset angular --appName "myApp" --style "css" --nx-cloud false
 ```
 
+# Firebase Notes
+
+- https://github.com/nxtend-team/nxtend/tree/main/packages/firebase
+- [Allow development of Firebase Cloud Functions](https://github.com/nrwl/nx/issues/836)
+- https://github.com/simondotm/nx-firebase
+  
 # @nxtend/firebase
 
 https://nxtend.dev/docs/firebase/getting-started
