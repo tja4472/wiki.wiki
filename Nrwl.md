@@ -1,6 +1,13 @@
 - [Website](#website)
 - [Install Nx globally](#install-nx-globally)
 - [Create workspace with an Angular app](#create-workspace-with-an-angular-app)
+- [Add Firebase emulators](#add-firebase-emulators)
+  - [Install firebase-tools](#install-firebase-tools)
+    - [Root folder](#root-folder)
+      - [.firebaserc](#firebaserc)
+      - [firebase.json](#firebasejson)
+      - [.gitignore](#gitignore)
+      - [package.json](#packagejson)
 - [Firebase Notes](#firebase-notes)
 - [@nxtend/firebase](#nxtendfirebase)
 - [cypress-firebase](#cypress-firebase)
@@ -18,6 +25,7 @@
   - [Use](#use)
 - [Add a Component to Library](#add-a-component-to-library)
 - [Add a Service to Library](#add-a-service-to-library)
+
 # Website
 
 - https://nx.dev/
@@ -34,12 +42,66 @@ npm install nx --global
 npx create-nx-workspace@latest myWorkspace --preset angular --appName "myApp" --style "css" --nx-cloud false
 ```
 
+# Add Firebase emulators
+
+## Install firebase-tools
+
+```sh
+npm install --save-dev --save-exact firebase-tools
+```
+
+### Root folder
+
+#### .firebaserc
+
+```json
+{}
+```
+
+#### firebase.json
+
+```json
+{
+  "emulators": {
+    "auth": {
+      "port": 9099
+    },
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": true
+    }
+  }
+}
+```
+
+#### .gitignore
+
+```
+# Firebase
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+```
+
+#### package.json
+
+```json
+"scripts": {
+    "npm run firebase -- --version": "",
+    "firebase": "firebase",
+    "emulators:start-demo": "firebase emulators:start --project demo-1"
+ }
+
+```
+
 # Firebase Notes
 
 - https://github.com/nxtend-team/nxtend/tree/main/packages/firebase
 - [Allow development of Firebase Cloud Functions](https://github.com/nrwl/nx/issues/836)
 - https://github.com/simondotm/nx-firebase
-  
+
 # @nxtend/firebase
 
 https://nxtend.dev/docs/firebase/getting-started
