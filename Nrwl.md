@@ -3,11 +3,11 @@
 - [Create workspace with an Angular app](#create-workspace-with-an-angular-app)
 - [Add Firebase emulators](#add-firebase-emulators)
   - [Install firebase-tools](#install-firebase-tools)
-    - [Root folder](#root-folder)
-      - [.firebaserc](#firebaserc)
-      - [firebase.json](#firebasejson)
-      - [.gitignore](#gitignore)
-      - [package.json](#packagejson)
+  - [Root folder](#root-folder)
+    - [.firebaserc](#firebaserc)
+    - [firebase.json](#firebasejson)
+    - [.gitignore](#gitignore)
+    - [package.json](#packagejson)
 - [Firebase Notes](#firebase-notes)
 - [@nxtend/firebase](#nxtendfirebase)
 - [cypress-firebase](#cypress-firebase)
@@ -50,15 +50,15 @@ npx create-nx-workspace@latest myWorkspace --preset angular --appName "myApp" --
 npm install --save-dev --save-exact firebase-tools
 ```
 
-### Root folder
+## Root folder
 
-#### .firebaserc
+### .firebaserc
 
 ```json
 {}
 ```
 
-#### firebase.json
+### firebase.json
 
 ```json
 {
@@ -76,7 +76,7 @@ npm install --save-dev --save-exact firebase-tools
 }
 ```
 
-#### .gitignore
+### .gitignore
 
 ```
 # Firebase
@@ -85,7 +85,7 @@ firestore-debug.log
 ui-debug.log
 ```
 
-#### package.json
+### package.json
 
 ```json
 "scripts": {
