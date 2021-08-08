@@ -1,5 +1,5 @@
 - [Website](#website)
-- [Install globally](#install-globally)
+- [Install Nx globally](#install-nx-globally)
 - [Create workspace with an Angular app](#create-workspace-with-an-angular-app)
 - [@nxtend/firebase](#nxtendfirebase)
 - [cypress-firebase](#cypress-firebase)
@@ -21,7 +21,7 @@
 
 - https://nx.dev/
 
-# Install globally
+# Install Nx globally
 
 ```sh
 npm install nx --global
