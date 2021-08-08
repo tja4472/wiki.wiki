@@ -1,9 +1,136 @@
-. https://nx.dev/
+- [Website](#website)
+- [Install globally](#install-globally)
+- [Create workspace with an Angular app](#create-workspace-with-an-angular-app)
+- [@nxtend/firebase](#nxtendfirebase)
+- [cypress-firebase](#cypress-firebase)
+- [aaaaa](#aaaaa)
+  - [Using real Firebase projects.](#using-real-firebase-projects)
+  - [Using real firebase projects with emulators.](#using-real-firebase-projects-with-emulators)
+  - [Using demo projects with emulators.](#using-demo-projects-with-emulators)
+- [Serve my-app](#serve-my-app)
+- [Test my-app](#test-my-app)
+- [Run e2e on my-app](#run-e2e-on-my-app)
+  - [The equivalent of Cypress open](#the-equivalent-of-cypress-open)
+  - [The equivalent of Cypress run](#the-equivalent-of-cypress-run)
+- [Add library](#add-library)
+  - [Test](#test)
+  - [Use](#use)
+- [Add a Component to Library](#add-a-component-to-library)
+- [Add a Service to Library](#add-a-service-to-library)
+# Website
 
-# Create Angular workspace and app
+- https://nx.dev/
+
+# Install globally
 
 ```sh
-npx create-nx-workspace@latest myWorkspace --preset=angular --appName="myApp" --style="css" --nx-cloud false
+npm install nx --global
+```
+
+# Create workspace with an Angular app
+
+```sh
+npx create-nx-workspace@latest myWorkspace --preset angular --appName "myApp" --style "css" --nx-cloud false
+```
+
+# @nxtend/firebase
+
+https://nxtend.dev/docs/firebase/getting-started
+npm --global install firebase-tools
+npm install --save-dev --save-exact @nxtend/firebase
+nx generate @nxtend/firebase:firebase-project
+nx run my-app:firebase --cmd init
+Don't select project if using demo-\* project.
+
+nx run my-app:firebase --cmd="emulators:start --project=demo-a"
+
+https://github.com/firebase/firebase-tools/issues/3549#issuecomment-874008452
+For now with demo-\* projects you should put the project ID in the following places:
+
+The --project flag when you start the emulators
+In your initializeApp calls
+
+# cypress-firebase
+
+1. https://github.com/prescottprue/cypress-firebase
+1. Install `cypress-firebase` and `firebase-admin`.
+
+   ```sh
+   npm install --save-dev --save-exact cypress-firebase firebase-admin
+   ```
+
+1. blah
+   ```ts
+   aaa;
+   ```
+
+# aaaaa
+
+https://firebase.google.com/docs/emulator-suite/connect_auth
+
+There are 3 scenarios when testing with Cypress:
+
+Run npm scripts:
+
+1. Using real Firebase projects.
+
+   1. start
+   1. cypress:open
+
+1. Using real firebase projects with emulators.
+
+   1. emulators:start-real
+   1. start:start:emulator-real
+   1. cypress:emulate-real
+
+1. Using demo projects with emulators.
+   1. emulators:start-demo
+   1. start:emulator-demo
+   1. cypress:emulate-demo
+
+## Using real Firebase projects.
+
+serviceAccount.json
+
+```json
+{
+  "type": "service_account",
+  "project_id": "Real Firebase project id"
+  // Other stuff.
+}
+```
+
+## Using real firebase projects with emulators.
+
+serviceAccount.json
+
+```json
+{
+  "type": "service_account",
+  "project_id": "Real Firebase project id"
+  // Other stuff.
+}
+```
+
+## Using demo projects with emulators.
+
+cypress > support > commands.ts
+
+```ts
+const fbInstance = firebase.initializeApp({
+  apiKey: 'demo-1-key',
+  projectId: 'demo-1',
+});
+```
+
+package.json
+
+```json
+  "scripts": {
+    "emulators:start-demo": "firebase emulators:start --only firestore,auth --project demo-1",
+    "start:emulator": "ng serve --configuration=emulator",
+     "cy:emulate": "cross-env FIRESTORE_EMULATOR_HOST=\"localhost:8080\" FIREBASE_AUTH_EMULATOR_HOST=\"localhost:9099\" npm run cy:open",
+  }
 ```
 
 # Serve my-app
