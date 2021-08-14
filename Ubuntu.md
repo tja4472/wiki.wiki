@@ -1,6 +1,3 @@
-# aaaaa 
-
-- [aaaaa](#aaaaa)
 - [Update Ubuntu via the Command Line](#update-ubuntu-via-the-command-line)
 - [Delete folder](#delete-folder)
 
