@@ -2,7 +2,7 @@
 - [@angular/cli](https://github.com/angular/angular-cli/releases)
 - [@angular/material](https://github.com/angular/components/releases)
 - [@angular-builders/jest](https://github.com/just-jeb/angular-builders/blob/master/packages/jest/CHANGELOG.md)
-- [@firebase/testing](https://github.com/firebase/firebase-js-sdk/blob/master/packages/testing/CHANGELOG.md)
+- [@firebase/rules-unit-testing](https://github.com/firebase/firebase-js-sdk/blob/master/packages/rules-unit-testing/CHANGELOG.md)
 - [@testing-library/user-event](https://github.com/testing-library/user-event/releases)
 - [cypress](https://github.com/cypress-io/cypress/releases)
 - [cypress-firebase](https://github.com/prescottprue/cypress-firebase/releases)
