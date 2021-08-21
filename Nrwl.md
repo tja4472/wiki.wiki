@@ -22,6 +22,8 @@
   - [The equivalent of Cypress run](#the-equivalent-of-cypress-run)
 - [Add library](#add-library)
   - [Test](#test)
+  - [Test single file](#test-single-file)
+  - [Test and watch single file](#test-and-watch-single-file)
   - [Use](#use)
 - [Add a Component to Library](#add-a-component-to-library)
 - [Add a Service to Library](#add-a-service-to-library)
@@ -241,7 +243,19 @@ npm run nx -- generate @nrwl/angular:library --name=myLibrary --style=css
 ## Test
 
 ```sh
-npm run nx -- test my-library
+npm run nx test my-library
+```
+
+## Test single file
+
+```sh
+npm run nx test my-library -- --testFile firestore.rules.spec.ts
+```
+
+## Test and watch single file
+
+```sh
+npm run nx test my-library -- --testFile firestore.rules.spec.ts --watch
 ```
 
 ## Use
