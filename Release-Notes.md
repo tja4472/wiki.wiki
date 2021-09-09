@@ -15,6 +15,7 @@
 - [karma](https://github.com/karma-runner/karma/releases)
 - [lint-staged](https://github.com/okonet/lint-staged/releases)
 - [prettier](https://github.com/prettier/prettier/releases)
+- [rxfire](https://github.com/FirebaseExtended/rxfire/releases)
 - [rxjs 7.x](https://github.com/ReactiveX/rxjs/blob/master/CHANGELOG.md)
 - [rxjs 6.x](https://github.com/ReactiveX/rxjs/blob/6.x/CHANGELOG.md)
 - [ts-jest](https://github.com/kulshekhar/ts-jest/blob/master/CHANGELOG.md)
