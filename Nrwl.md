@@ -1,4 +1,4 @@
-- [Website](#website)
+- [Websites](#websites)
 - [Install Nx globally](#install-nx-globally)
 - [Create workspace with an Angular app](#create-workspace-with-an-angular-app)
 - [Add Firebase emulators](#add-firebase-emulators)
@@ -28,9 +28,11 @@
 - [Add a Component to Library](#add-a-component-to-library)
 - [Add a Service to Library](#add-a-service-to-library)
 
-# Website
+# Websites
 
 - https://nx.dev/
+- https://github.com/nrwl/nx
+- https://github.com/nrwl/nx-examples
 
 # Install Nx globally
 
