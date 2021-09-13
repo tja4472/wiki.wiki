@@ -238,13 +238,13 @@ npm run nx -- e2e my-app-e2e
 
 # Add library
 
-```sh
-npm run nx -- generate @nrwl/angular:library --name=myLibrary --style=css
+```bash
+nx generate @nrwl/angular:library --name=myLibrary --style=css
 ```
 
 ## Test
 
-```sh
+```bash
 npm run nx test my-library
 ```
 
@@ -311,8 +311,8 @@ npm run nx -- generate @schematics/angular:component --name=myComponent --projec
 
 # Add a Service to Library
 
-```sh
-npm run nx -- generate @schematics/angular:service --name=myService --project=my-library
+```bash
+nx generate @schematics/angular:service --name=myService --project=my-library
 ```
 
 - Edit libs/my-library/src/index.ts. Add export from service.
