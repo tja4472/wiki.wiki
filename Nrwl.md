@@ -1,6 +1,8 @@
 - [Websites](#websites)
 - [Install Nx globally](#install-nx-globally)
 - [Create workspace with an Angular app](#create-workspace-with-an-angular-app)
+- [Testing](#testing)
+  - [Test all](#test-all)
 - [Add Firebase emulators](#add-firebase-emulators)
   - [Install firebase-tools](#install-firebase-tools)
   - [Root folder](#root-folder)
@@ -44,6 +46,14 @@ npm install nx --global
 
 ```sh
 npx create-nx-workspace@latest myWorkspace --preset angular --appName "myApp" --style "css" --nx-cloud false
+```
+
+# Testing
+
+## Test all
+
+```bash
+nx run-many --all --target=test
 ```
 
 # Add Firebase emulators
