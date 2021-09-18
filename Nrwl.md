@@ -3,6 +3,7 @@
 - [Create workspace with an Angular app](#create-workspace-with-an-angular-app)
 - [Testing](#testing)
   - [Test all](#test-all)
+  - [jest-runner-groups](#jest-runner-groups)
 - [Add Firebase emulators](#add-firebase-emulators)
   - [Install firebase-tools](#install-firebase-tools)
   - [Root folder](#root-folder)
@@ -54,6 +55,42 @@ npx create-nx-workspace@latest myWorkspace --preset angular --appName "myApp" --
 
 ```bash
 nx run-many --all --target=test
+```
+
+## jest-runner-groups
+
+https://github.com/eugene-manuilov/jest-runner-groups
+
+```bash
+npm install --save-dev --save-exact jest-runner-groups
+```
+
+Add docblock to spec file.
+
+```ts
+// create.emul.spec.ts
+/**
+ * @group emulator-required
+ */
+```
+
+Update `jest.config.js` in `apps` & `libs` folders:
+
+- `apps > my-angular-app`
+- `libs > my-library`
+
+```js
+module.exports = {
+    ...
+    runner: "groups"
+};
+```
+
+package.json scripts
+
+```json
+"test-all-emulator": "nx run-many --all --target=test --runInBand --group=emulator-required",
+"test-all-no-emulator": "nx run-many --all --target=test --group=-emulator-required",
 ```
 
 # Add Firebase emulators
