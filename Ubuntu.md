@@ -4,6 +4,7 @@
 - [NVM - Node Version Manager](#nvm---node-version-manager)
   - [Website](#website)
   - [List versions](#list-versions)
+  - [Set default node version](#set-default-node-version)
   - [Migrating Global Packages While Installing](#migrating-global-packages-while-installing)
 
 # Update Ubuntu via the Command Line
@@ -43,6 +44,14 @@ https://github.com/nvm-sh/nvm
 
 ```bash
 nvm ls
+```
+
+## Set default node version
+
+To set a default Node version to be used in any new shell, use the alias 'default':
+
+```bash
+nvm alias default node
 ```
 
 ## Migrating Global Packages While Installing
