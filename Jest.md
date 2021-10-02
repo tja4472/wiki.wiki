@@ -1,3 +1,13 @@
+- [AA](#aa)
+- [jest-runner-groups](#jest-runner-groups)
+  - [TypeScript paths](#typescript-paths)
+- [vscode-jest & ngrx/platform](#vscode-jest--ngrxplatform)
+    - [settings.json](#settingsjson)
+    - [jestGlobalMocks.ts](#jestglobalmocksts)
+    - [package.json: Edit transformIgnorePatterns](#packagejson-edit-transformignorepatterns)
+
+# AA
+
 - https://jestjs.io/en/
 - https://github.com/jest-community/vscode-jest
 - https://github.com/thymikee/jest-preset-angular
@@ -16,6 +26,39 @@ npx jest --testNamePattern='Sign In Page'
 
 ```sh
 npx jest --clearCache
+```
+
+# jest-runner-groups
+
+https://github.com/eugene-manuilov/jest-runner-groups
+
+```bash
+npm install --save-dev --save-exact jest-runner-groups
+```
+
+Add docblock to spec file.
+
+```ts
+// create.emul.spec.ts
+/**
+ * @group emulator-required
+ */
+```
+
+Update `jest.config.js`.
+
+```js
+module.exports = {
+    ...
+    runner: "groups"
+};
+```
+
+package.json scripts
+
+```json
+"test-all-emulator": "jest --runInBand --group=emulator-required",
+"test-all-no-emulator": "jest --group=-emulator-required",
 ```
 
 ## TypeScript paths
