@@ -21,4 +21,5 @@
 - [ts-jest](https://github.com/kulshekhar/ts-jest/blob/master/CHANGELOG.md)
 - [tslib](https://github.com/microsoft/tslib/releases)
 - [typescript](https://github.com/microsoft/TypeScript/releases)
+- [typescript-eslint](https://github.com/typescript-eslint/typescript-eslint/blob/master/CHANGELOG.md)
 - [zone.js](https://github.com/angular/angular/blob/master/packages/zone.js/CHANGELOG.md)
