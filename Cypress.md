@@ -1,12 +1,19 @@
+- [Websites](#websites)
+- [Install Cypress](#install-cypress)
+- [Add Angular test files](#add-angular-test-files)
+
+# Websites
+
 - https://www.cypress.io/
 - [GitHub](https://github.com/cypress-io/cypress)
 
-npm install --save-dev --save-exact cypress
-
 # Install Cypress
 
-```sh
+```bash
 npm install --save-dev --save-exact cypress
+```
+
+```bash
 npx cypress open
 ```
 
