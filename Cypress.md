@@ -1,18 +1,18 @@
-- [Websites](#websites)
-- [Install Cypress](#install-cypress)
-- [Update package.json](#update-packagejson)
-- [Add tsconfig.json](#add-tsconfigjson)
-- [Add typescipt.spec.ts](#add-typesciptspects)
-- [Add Angular test files](#add-angular-test-files)
-  - [Add po.ts](#add-pots)
-  - [Add angular.spec.ts](#add-angularspects)
+- [1. Websites](#1-websites)
+- [2. Install Cypress](#2-install-cypress)
+- [3. Update package.json](#3-update-packagejson)
+- [4. Add tsconfig.json](#4-add-tsconfigjson)
+- [5. Add typescipt.spec.ts](#5-add-typesciptspects)
+- [6. Add Angular test files](#6-add-angular-test-files)
+  - [6.1. Add po.ts](#61-add-pots)
+  - [6.2. Add angular.spec.ts](#62-add-angularspects)
 
-# Websites
+# 1. Websites
 
 - https://www.cypress.io/
 - [GitHub](https://github.com/cypress-io/cypress)
 
-# Install Cypress
+# 2. Install Cypress
 
 ```bash
 npm install --save-dev --save-exact cypress
@@ -22,7 +22,7 @@ npm install --save-dev --save-exact cypress
 npx cypress open
 ```
 
-# Update package.json
+# 3. Update package.json
 
 ```json
 {
@@ -33,7 +33,7 @@ npx cypress open
 }
 ```
 
-# Add tsconfig.json
+# 4. Add tsconfig.json
 
 In `cypress` folder
 
@@ -49,7 +49,7 @@ In `cypress` folder
 }
 ```
 
-# Add typescipt.spec.ts
+# 5. Add typescipt.spec.ts
 
 In `cypress/integration` folder.
 
@@ -59,9 +59,9 @@ it('works', () => {
 });
 ```
 
-# Add Angular test files
+# 6. Add Angular test files
 
-## Add po.ts
+## 6.1. Add po.ts
 
 In `cypress\support` folder.
 
@@ -74,7 +74,7 @@ export const navigateTo = () => cy.visit(url);
 export const getGreeting = () => cy.get('.toolbar > span');
 ```
 
-## Add angular.spec.ts
+## 6.2. Add angular.spec.ts
 
 In `cypress\integrations\`
 
