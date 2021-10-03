@@ -4,6 +4,8 @@
 - [Add tsconfig.json](#add-tsconfigjson)
 - [Add typescipt.spec.ts](#add-typesciptspects)
 - [Add Angular test files](#add-angular-test-files)
+  - [Add po.ts](#add-pots)
+  - [Add angular.spec.ts](#add-angularspects)
 
 # Websites
 
@@ -49,7 +51,7 @@ In `cypress` folder
 
 # Add typescipt.spec.ts
 
-In `cypress/integration` folder
+In `cypress/integration` folder.
 
 ```ts
 it('works', () => {
@@ -59,7 +61,9 @@ it('works', () => {
 
 # Add Angular test files
 
-cypress\support\po.ts
+## Add po.ts
+
+In `cypress\support` folder.
 
 ```ts
 // we could place this url into cypress.json as "baseUrl"
@@ -67,11 +71,12 @@ const url = 'http://localhost:4200';
 
 export const navigateTo = () => cy.visit(url);
 
-export const getGreeting = () => cy.get('app-root h1');
-// export const getGreeting = () => cy.get('[data-test=title]');
+export const getGreeting = () => cy.get('.toolbar > span');
 ```
 
-cypress\integrations\angular-spec.ts
+## Add angular.spec.ts
+
+In `cypress\integrations\`
 
 ```ts
 import { navigateTo, getGreeting } from '../support/po';
@@ -80,11 +85,7 @@ describe('Hello Angular', () => {
   beforeEach(navigateTo);
 
   it('should display welcome message', () => {
-    getGreeting().contains('Welcome to');
-  });
-
-  it('has 3 links', () => {
-    cy.get('app-root li a').should('have.length', 3);
+    getGreeting().contains('Welcome');
   });
 });
 ```
