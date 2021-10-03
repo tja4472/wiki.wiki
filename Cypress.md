@@ -1,5 +1,8 @@
 - [Websites](#websites)
 - [Install Cypress](#install-cypress)
+- [Update package.json](#update-packagejson)
+- [Add tsconfig.json](#add-tsconfigjson)
+- [Add typescipt.spec.ts](#add-typesciptspects)
 - [Add Angular test files](#add-angular-test-files)
 
 # Websites
@@ -17,31 +20,36 @@ npm install --save-dev --save-exact cypress
 npx cypress open
 ```
 
-package.json
-
-```json
-  "scripts": {
-    "cy:run": "cypress run",
-    "cy:open": "cypress open"
-  },
-```
-
-Add tsconfig.json to cypress folder
+# Update package.json
 
 ```json
 {
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  }
+}
+```
+
+# Add tsconfig.json
+
+In `cypress` folder
+
+```json
+{
+  "extends": "../tsconfig.json",
   "compilerOptions": {
+    "sourceMap": false,
     "strict": true,
-    "baseUrl": "../node_modules",
-    "target": "es5",
-    "lib": ["es5", "dom"],
     "types": ["cypress"]
   },
   "include": ["**/*.ts"]
 }
 ```
 
-Add spec.ts to cypress/integration folder
+# Add typescipt.spec.ts
+
+In `cypress/integration` folder
 
 ```ts
 it('works', () => {
