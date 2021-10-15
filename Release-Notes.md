@@ -7,6 +7,7 @@
 - [cypress](https://github.com/cypress-io/cypress/releases)
 - [cypress-firebase](https://github.com/prescottprue/cypress-firebase/releases)
 - [date-fns](https://github.com/date-fns/date-fns/blob/master/CHANGELOG.md)
+- [eslint](https://github.com/eslint/eslint/blob/main/CHANGELOG.md)
 - [firebase](https://firebase.google.com/support/release-notes/js)
 - [firebase-admin](https://github.com/firebase/firebase-admin-node/releases)
 - [firebase-tools](https://github.com/firebase/firebase-tools/releases)
