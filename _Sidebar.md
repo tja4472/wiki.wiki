@@ -26,6 +26,7 @@
 - [Rxjs](RxJs)
 - [RegEx](RegEx)
 - [Release Notes](Release-Notes)
+- [TypeScript](Typescript)
 - [Ubuntu](Ubuntu)
 - Vs Code
   - [Settings](VsCode-Settings)
