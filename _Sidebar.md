@@ -7,6 +7,7 @@
   - [Jest Builder](Angular-New-App-Jest-Builder)
   - [Jest Preset](Angular-New-App-Jest-Preset)
 - [Cypress](Cypress)
+- [Eslint](Eslint)
 - [GitHub Pull Request](Git-Hub-Pull-Request)
 - Ionic
   - [Ionic](Ionic)
