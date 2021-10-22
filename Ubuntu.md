@@ -1,4 +1,8 @@
 - [Update Ubuntu via the Command Line](#update-ubuntu-via-the-command-line)
+- [Install Chrome](#install-chrome)
+- [Manuals](#manuals)
+  - [apt-key](#apt-key)
+  - [wget](#wget)
 - [Delete folder](#delete-folder)
 - [Run ‘sudo’ Command Without Entering a Password](#run-sudo-command-without-entering-a-password)
 - [NVM - Node Version Manager](#nvm---node-version-manager)
@@ -11,6 +15,50 @@
 
 ```bash
 sudo apt update && sudo apt upgrade -y
+```
+
+# Install Chrome
+
+# Manuals
+
+## apt-key
+
+apt-key - APT key management utility
+
+apt-key [--keyring filename] {add filename | del keyid | export keyid | exportall | list | finger | adv | update | net-update | {-v | --version} | {-h | --help}}
+
+https://manpages.ubuntu.com/manpages/focal/man8/apt-key.8.html
+
+- `add` _filename_
+
+  Add a new key to the list of trusted keys. The key is read from the filename given with the parameter filename or if the filename is `-` from standard input.
+
+- `list`
+
+  List trusted keys with fingerprints.
+
+```bash
+sudo apt-key add -
+```
+
+## wget
+
+Wget - The non-interactive network downloader.
+
+wget [option]... [URL]...
+
+https://manpages.ubuntu.com/manpages/focal/en/man1/wget.1.html
+
+- `-q`
+
+  Turn off Wget's output.
+
+- `-O` _file_
+
+  If `-` is used as file, documents will be printed to standard output, disabling link conversion.
+
+```bash
+wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub
 ```
 
 # Delete folder
