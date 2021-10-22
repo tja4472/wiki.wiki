@@ -1,4 +1,4 @@
-- [AA](#aa)
+- [Links](#links)
 - [jest-runner-groups](#jest-runner-groups)
   - [TypeScript paths](#typescript-paths)
 - [vscode-jest & ngrx/platform](#vscode-jest--ngrxplatform)
@@ -6,7 +6,10 @@
     - [jestGlobalMocks.ts](#jestglobalmocksts)
     - [package.json: Edit transformIgnorePatterns](#packagejson-edit-transformignorepatterns)
 
-# AA
+# Links
+
+- [Issues](https://github.com/facebook/jest/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
+- [ChangeLog](https://github.com/facebook/jest/blob/main/CHANGELOG.md)
 
 - https://jestjs.io/en/
 - https://github.com/jest-community/vscode-jest
