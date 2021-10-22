@@ -19,6 +19,26 @@ sudo apt update && sudo apt upgrade -y
 
 # Install Chrome
 
+https://www.ubuntuupdates.org/ppa/google_chrome
+
+1. Add Key:
+
+   ```bash
+   wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
+   ```
+
+1. Set repository:
+   ```bash
+   sudo sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
+   ```
+1. Install package:
+   ```bash
+   sudo apt-get update
+   ```
+   ```bash
+   sudo apt-get install google-chrome-stable
+   ```
+
 # Manuals
 
 ## apt-key
@@ -33,13 +53,13 @@ https://manpages.ubuntu.com/manpages/focal/man8/apt-key.8.html
 
   Add a new key to the list of trusted keys. The key is read from the filename given with the parameter filename or if the filename is `-` from standard input.
 
-- `list`
-
-  List trusted keys with fingerprints.
-
 ```bash
 sudo apt-key add -
 ```
+
+- `list`
+
+  List trusted keys with fingerprints.
 
 ## wget
 
