@@ -2,6 +2,7 @@
 - [Install Chrome](#install-chrome)
 - [Manuals](#manuals)
   - [apt-key](#apt-key)
+  - [sh](#sh)
   - [wget](#wget)
 - [Delete folder](#delete-folder)
 - [Run ‘sudo’ Command Without Entering a Password](#run-sudo-command-without-entering-a-password)
@@ -60,6 +61,23 @@ sudo apt-key add -
 - `list`
 
   List trusted keys with fingerprints.
+
+## sh
+
+sh — shell, the standard command language interpreter
+
+sh −c [−abCefhimnuvx] [−o option]... [+abCefhimnuvx] [+o option]...
+command_string [command_name [argument...]]
+
+https://manpages.ubuntu.com/manpages/focal/en/man1/sh.1posix.html
+
+- `-c`
+
+  Read commands from the command_string operand.
+
+  ```bash
+  sudo sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
+  ```
 
 ## wget
 
