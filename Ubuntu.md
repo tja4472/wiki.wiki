@@ -141,6 +141,10 @@ To set a default Node version to be used in any new shell, use the alias 'defaul
 nvm alias default node
 ```
 
+```bash
+nvm alias default 14.18.1
+```
+
 ## Migrating Global Packages While Installing
 
 If you want to install a new version of Node.js and migrate npm packages from a previous version:
@@ -151,6 +155,12 @@ nvm install node --reinstall-packages-from=node
 
 This will first use "nvm version node" to identify the current version you're migrating packages from. Then it resolves the new version to install from the remote server and installs it. Lastly, it runs "nvm reinstall-packages" to reinstall the npm packages from your prior version of Node to the new one.
 i.e. v16.10.0 --> v17.0.1
+
+To update npm at the same time add the --latest-npm flag, like this:
+
+```bash
+nvm install 'lts/*' --reinstall-packages-from=default --latest-npm
+```
 
 ## Get the latest supported npm version on the current node version:
 
