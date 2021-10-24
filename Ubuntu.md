@@ -11,6 +11,7 @@
   - [List versions](#list-versions)
   - [Set default node version](#set-default-node-version)
   - [Migrating Global Packages While Installing](#migrating-global-packages-while-installing)
+  - [Get the latest supported npm version on the current node version:](#get-the-latest-supported-npm-version-on-the-current-node-version)
 
 # Update Ubuntu via the Command Line
 
@@ -146,4 +147,13 @@ If you want to install a new version of Node.js and migrate npm packages from a 
 
 ```bash
 nvm install node --reinstall-packages-from=node
+```
+
+This will first use "nvm version node" to identify the current version you're migrating packages from. Then it resolves the new version to install from the remote server and installs it. Lastly, it runs "nvm reinstall-packages" to reinstall the npm packages from your prior version of Node to the new one.
+i.e. v16.10.0 --> v17.0.1
+
+## Get the latest supported npm version on the current node version:
+
+```bash
+nvm install-latest-npm
 ```
