@@ -4,6 +4,7 @@
 - [@angular-builders/jest](https://github.com/just-jeb/angular-builders/blob/master/packages/jest/CHANGELOG.md)
 - [@firebase/rules-unit-testing](https://github.com/firebase/firebase-js-sdk/blob/master/packages/rules-unit-testing/CHANGELOG.md)
 - [@testing-library/user-event](https://github.com/testing-library/user-event/releases)
+- [angular-eslint](https://github.com/angular-eslint/angular-eslint/blob/master/CHANGELOG.md)
 - [cypress](https://github.com/cypress-io/cypress/releases)
 - [cypress-firebase](https://github.com/prescottprue/cypress-firebase/releases)
 - [date-fns](https://github.com/date-fns/date-fns/blob/master/CHANGELOG.md)
