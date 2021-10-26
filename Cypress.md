@@ -1,4 +1,4 @@
-- [1. Websites](#1-websites)
+- [1. Links](#1-links)
 - [2. Install Cypress](#2-install-cypress)
 - [3. Update package.json](#3-update-packagejson)
 - [4. Add tsconfig.json](#4-add-tsconfigjson)
@@ -6,8 +6,10 @@
 - [6. Add Angular test files](#6-add-angular-test-files)
   - [6.1. Add po.ts](#61-add-pots)
   - [6.2. Add angular.spec.ts](#62-add-angularspects)
+- [7. Hooks](#7-hooks)
+- [8. Excluding and Including Tests](#8-excluding-and-including-tests)
 
-# 1. Websites
+# 1. Links
 
 - https://www.cypress.io/
 - [GitHub](https://github.com/cypress-io/cypress)
@@ -87,5 +89,67 @@ describe('Hello Angular', () => {
   it('should display welcome message', () => {
     getGreeting().contains('Welcome');
   });
+});
+```
+
+# 7. Hooks
+
+https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests#Hooks
+
+```ts
+before(() => {
+  // root-level hook
+  // runs once before all tests
+});
+
+beforeEach(() => {
+  // root-level hook
+  // runs before every test block
+});
+
+afterEach(() => {
+  // runs after each test block
+});
+
+after(() => {
+  // runs once all tests are done
+});
+
+describe('Hooks', () => {
+  before(() => {
+    // runs once before all tests in the block
+  });
+
+  beforeEach(() => {
+    // runs before each test in the block
+  });
+
+  afterEach(() => {
+    // runs after each test in the block
+  });
+
+  after(() => {
+    // runs once after all tests in the block
+  });
+});
+```
+
+# 8. Excluding and Including Tests
+
+https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests#Excluding-and-Including-Tests
+
+To run a specified suite or test, append .only to the function.
+
+```ts
+it.only('returns "fizz" when number is multiple of 3', () => {
+  numsExpectedToEq([9, 12, 18], 'fizz');
+});
+```
+
+To skip a specified suite or test, append .skip() to the function. All nested suites will also be skipped.
+
+```ts
+it.skip('returns "fizz" when number is multiple of 3', () => {
+  numsExpectedToEq([9, 12, 18], 'fizz');
 });
 ```
