@@ -14,6 +14,7 @@
 - [firebase-tools](https://github.com/firebase/firebase-tools/releases)
 - [husky](https://github.com/typicode/husky/releases)
 - [jest](https://github.com/facebook/jest/blob/master/CHANGELOG.md)
+- [jest-preset-angular](https://github.com/thymikee/jest-preset-angular/blob/main/CHANGELOG.md)
 - [karma](https://github.com/karma-runner/karma/releases)
 - [lint-staged](https://github.com/okonet/lint-staged/releases)
 - [npm](https://github.com/npm/cli/blob/latest/CHANGELOG.md)
