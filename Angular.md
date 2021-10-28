@@ -1,8 +1,10 @@
 - [Links](#links)
 - [Tree-shakable providers](#tree-shakable-providers)
-- [Add feature module](#add-feature-module)
+- [Create component](#create-component)
   - [Generate module](#generate-module)
   - [Generate component](#generate-component)
+  - [Create public-api.ts](#create-public-apits)
+  - [Create index.ts](#create-indexts)
 
 # Links
 
@@ -22,32 +24,49 @@
 - [Tree-shakable providers](https://angular.io/guide/dependency-injection#tree-shakable-providers)
 - [Tree Shakeable Providers and Services in Angular](https://coryrylan.com/blog/tree-shakeable-providers-and-services-in-angular)
 
-# Add feature module
+# Create component
 
 ## Generate module
 
 ```bash
-npx ng generate @schematics/angular:module --name=ComponentA
+npx ng generate @schematics/angular:module --name=components/ComponentB
 ```
 
 Result:
 
 ```bash
-CREATE src/app/component-a/component-a.module.ts
+CREATE src/app/components/component-b/component-b.module.ts
 ```
 
 ## Generate component
 
 ```bash
-npx ng generate @schematics/angular:component --name=component-a/ComponentA
+npx ng generate @schematics/angular:component --name=components/component-b/ComponentB --flat
 ```
 
 Result:
 
 ```bash
-CREATE src/app/component-a/component-a/component-a.component.css (0 bytes)
-CREATE src/app/component-a/component-a/component-a.component.html (26 bytes)
-CREATE src/app/component-a/component-a/component-a.component.spec.ts (655 bytes)
-CREATE src/app/component-a/component-a/component-a.component.ts (294 bytes)
-UPDATE src/app/component-a/component-a.module.ts (288 bytes)
+CREATE src/app/components/component-b/component-b.component.css (0 bytes)
+CREATE src/app/components/component-b/component-b.component.html (26 bytes)
+CREATE src/app/components/component-b/component-b.component.spec.ts (655 bytes)
+CREATE src/app/components/component-b/component-b.component.ts (294 bytes)
+UPDATE src/app/components/component-b/component-b.module.ts (286 bytes)
+```
+
+## Create public-api.ts
+
+`src/app/components/component-b/public-api.ts`
+
+```ts
+export * from './component-b.component';
+export * from './component-b.module';
+```
+
+## Create index.ts
+
+`src/app/components/component-b/index.ts`
+
+```ts
+export * from './public-api';
 ```
