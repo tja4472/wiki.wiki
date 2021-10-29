@@ -1,6 +1,6 @@
 - [Links](#links)
 - [Tree-shakable providers](#tree-shakable-providers)
-- [Create component](#create-component)
+- [Create component - ComponentBComponent](#create-component---componentbcomponent)
   - [Generate module](#generate-module)
   - [Generate component](#generate-component)
   - [Create public-api.ts](#create-public-apits)
@@ -24,7 +24,7 @@
 - [Tree-shakable providers](https://angular.io/guide/dependency-injection#tree-shakable-providers)
 - [Tree Shakeable Providers and Services in Angular](https://coryrylan.com/blog/tree-shakeable-providers-and-services-in-angular)
 
-# Create component
+# Create component - ComponentBComponent
 
 ## Generate module
 
