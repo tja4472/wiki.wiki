@@ -10,6 +10,7 @@
 
 - [Issues](https://github.com/facebook/jest/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - [ChangeLog](https://github.com/facebook/jest/blob/main/CHANGELOG.md)
+- [StackOverflow](https://stackoverflow.com/questions/tagged/jestjs)
 
 - https://jestjs.io/en/
 - https://github.com/jest-community/vscode-jest
