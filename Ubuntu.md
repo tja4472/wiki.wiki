@@ -18,6 +18,7 @@
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
+aa
 
 # Install Chrome
 
