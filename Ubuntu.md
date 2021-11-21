@@ -12,13 +12,20 @@
   - [Set default node version](#set-default-node-version)
   - [Migrating Global Packages While Installing](#migrating-global-packages-while-installing)
   - [Get the latest supported npm version on the current node version:](#get-the-latest-supported-npm-version-on-the-current-node-version)
+- [Setup development environment](#setup-development-environment)
+  - [Install vscode](#install-vscode)
+  - [Setup Google Account](#setup-google-account)
+  - [Install Chrome](#install-chrome-1)
+  - [Install git](#install-git)
+  - [Install vscode extension](#install-vscode-extension)
+  - [Install nvm](#install-nvm)
+  - [Install Java](#install-java)
 
 # Update Ubuntu via the Command Line
 
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
-aa
 
 # Install Chrome
 
@@ -167,4 +174,81 @@ nvm install 'lts/*' --reinstall-packages-from=default --latest-npm
 
 ```bash
 nvm install-latest-npm
+```
+
+# Setup development environment
+
+## Install vscode
+
+- From Ubuntu Software.
+
+## Setup Google Account
+
+- Settings
+
+## Install Chrome
+
+- Download file and save https://www.google.com/chrome/
+- Right click on file `open with software install`.
+
+## Install git
+
+- https://git-scm.com/download/linux
+
+```bash
+sudo add-apt-repository ppa:git-core/ppa
+```
+
+```bash
+sudo apt update
+```
+
+```bash
+sudo apt install git
+```
+
+```bash
+git config --global core.autocrlf input
+```
+
+```bash
+git config --global user.name "Tim"
+```
+
+```bash
+git config --global user.email tja2353@gmail.com
+```
+
+```bash
+git config --global pull.rebase false
+```
+## Install vscode extension
+
+To allow logging in to GitHub.
+
+GitHub Pull Requests and Issues
+v0.32.0
+
+## Install nvm
+
+```bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
+```
+
+```bash
+nvm install 'lts/*'
+```
+
+```bash
+nvm install-latest-npm
+```
+
+## Install Java
+
+Required to run Firebase emulators
+
+https://openjdk.java.net/install/
+
+```bash
+sudo apt-get install openjdk-8-jre
 ```
