@@ -20,6 +20,12 @@ npx ng update @angular/cli
 npm ls --depth=0
 ```
 
+To push a single tag:
+
+```bash
+git push origin <tag_name>
+```
+
 https://support.microsoft.com/en-us/topic/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files-79aa86cb-ca52-166a-92a3-966e85d4094e
 
 1. DISM.exe /Online /Cleanup-image /Restorehealth
