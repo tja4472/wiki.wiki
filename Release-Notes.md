@@ -5,6 +5,7 @@
 - [@angular-eslint](https://github.com/angular-eslint/angular-eslint/blob/master/CHANGELOG.md)
 - [@firebase/rules-unit-testing](https://github.com/firebase/firebase-js-sdk/blob/master/packages/rules-unit-testing/CHANGELOG.md)
 - [@testing-library/user-event](https://github.com/testing-library/user-event/releases)
+- [@typescript-eslint](https://github.com/typescript-eslint/typescript-eslint/blob/master/CHANGELOG.md)
 - [cypress](https://github.com/cypress-io/cypress/releases)
 - [cypress-firebase](https://github.com/prescottprue/cypress-firebase/releases)
 - [date-fns](https://github.com/date-fns/date-fns/blob/master/CHANGELOG.md)
@@ -25,5 +26,4 @@
 - [ts-jest](https://github.com/kulshekhar/ts-jest/blob/master/CHANGELOG.md)
 - [tslib](https://github.com/microsoft/tslib/releases)
 - [typescript](https://github.com/microsoft/TypeScript/releases)
-- [typescript-eslint](https://github.com/typescript-eslint/typescript-eslint/blob/master/CHANGELOG.md)
 - [zone.js](https://github.com/angular/angular/blob/master/packages/zone.js/CHANGELOG.md)
