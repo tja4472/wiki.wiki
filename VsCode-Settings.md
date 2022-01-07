@@ -29,3 +29,13 @@ export { SignInPageActions };
 // consumer.ts
 import { SignInPageActionsA } from '@app/auth/actions';
 ```
+
+# search.exclude
+
+```json
+{
+  "search.exclude": {
+    "package-lock.json": true
+  }
+}
+```
