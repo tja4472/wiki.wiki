@@ -1,4 +1,8 @@
-# typescript.preferences.renameShorthandProperties
+- [typescript.preferences.useAliasesForRenames](#typescriptpreferencesusealiasesforrenames)
+  - [useAliasesForRenames = true](#usealiasesforrenames--true)
+  - [useAliasesForRenames = false](#usealiasesforrenames--false)
+- [search.exclude](#searchexclude)
+# typescript.preferences.useAliasesForRenames
 
 ```ts
 // auth\actions\index.ts
@@ -9,7 +13,7 @@ export { SignInPageActions };
 
 Rename symbol `SignInPageActions` to `SignInPageActionsA`.
 
-## renameShorthandProperties = true
+## useAliasesForRenames = true
 
 ```ts
 // auth\actions\index.ts
@@ -18,7 +22,7 @@ import * as SignInPageActionsA from '@app/auth/actions/sign-in-page.actions';
 export { SignInPageActionsA as SignInPageActions };
 ```
 
-## renameShorthandProperties = false
+## useAliasesForRenames = false
 
 ```ts
 // auth\actions\index.ts
