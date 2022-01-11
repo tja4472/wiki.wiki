@@ -409,6 +409,8 @@ import { MyServiceService } from '@my-workspace/my-library';
 
 # vscode-references-test
 
+- https://github.com/tja4472/vscode-references-test
+
 ## Install Nx globally
 
 ```bash
