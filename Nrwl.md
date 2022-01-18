@@ -41,7 +41,6 @@
   - [Add library](#add-library-1)
   - [Add data.ts](#add-datats)
   - [Update index.ts](#update-indexts)
-  - [Update app.module.ts](#update-appmodulets)
   - [Update app.component.ts](#update-appcomponentts)
 
 # Websites
@@ -432,7 +431,7 @@ cd my-workspace-vscode
 ## Add library
 
 ```bash
-nx generate @nrwl/angular:library --name=myLibrary
+nx generate @nrwl/angular:library --name=myLibrary --skipModule
 ```
 
 ## Add data.ts
@@ -450,28 +449,7 @@ export interface Todo {
 libs>my-library>src>lib
 
 ```ts
-export * from './lib/my-library.module';
 export * from './lib/data';
-```
-
-## Update app.module.ts
-
-```ts
-import { NgModule } from '@angular/core';
-import { BrowserModule } from '@angular/platform-browser';
-
-import { AppComponent } from './app.component';
-import { NxWelcomeComponent } from './nx-welcome.component';
-
-import { MyLibraryModule } from '@my-workspace-vscode/my-library';
-
-@NgModule({
-  declarations: [AppComponent, NxWelcomeComponent],
-  imports: [BrowserModule, MyLibraryModule],
-  providers: [],
-  bootstrap: [AppComponent],
-})
-export class AppModule {}
 ```
 
 ## Update app.component.ts
