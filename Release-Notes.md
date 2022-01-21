@@ -1,5 +1,6 @@
 - [@angular/core](https://github.com/angular/angular/blob/master/CHANGELOG.md)
 - [@angular/cli](https://github.com/angular/angular-cli/releases)
+- [@angular/fire](https://github.com/angular/angularfire/blob/master/CHANGELOG.md)
 - [@angular/material](https://github.com/angular/components/releases)
 - [@angular-builders/jest](https://github.com/just-jeb/angular-builders/blob/master/packages/jest/CHANGELOG.md)
 - [@angular-eslint](https://github.com/angular-eslint/angular-eslint/blob/master/CHANGELOG.md)
@@ -26,4 +27,5 @@
 - [ts-jest](https://github.com/kulshekhar/ts-jest/blob/master/CHANGELOG.md)
 - [tslib](https://github.com/microsoft/tslib/releases)
 - [typescript](https://github.com/microsoft/TypeScript/releases)
+- [vscode](https://github.com/microsoft/vscode/releases)
 - [zone.js](https://github.com/angular/angular/blob/master/packages/zone.js/CHANGELOG.md)
