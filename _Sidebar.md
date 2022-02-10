@@ -29,5 +29,5 @@
 - [Release Notes](Release-Notes)
 - [TypeScript](Typescript)
 - [Ubuntu](Ubuntu)
-- [Vs Code](VsCode.md)
+- [Vs Code](VsCode)
   - [Settings](VsCode-Settings)
