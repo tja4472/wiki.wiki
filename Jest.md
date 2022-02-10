@@ -5,6 +5,7 @@
     - [settings.json](#settingsjson)
     - [jestGlobalMocks.ts](#jestglobalmocksts)
     - [package.json: Edit transformIgnorePatterns](#packagejson-edit-transformignorepatterns)
+- [Tesing Observables](#tesing-observables)
 
 # Links
 
@@ -125,3 +126,51 @@ Object.defineProperty(window, 'matchMedia', {
 After upgrade Angular to v8: Can't resolve all parameters for Component: (?)
 
 https://github.com/thymikee/jest-preset-angular/issues/288
+
+# Tesing Observables
+
+- https://jestjs.io/docs/asynchronous
+
+```ts
+it('should create random name', () => {
+  //
+});
+```
+
+```ts
+it('should create random name', async () => {
+  //
+});
+```
+
+```ts
+it('xxxx', (done) => {
+  (async () => {
+    //
+  })();
+});
+```
+
+```ts
+it('should get unwrapped snapshot', (done) => {
+  (async () => {
+    const { angularFirestore } = await setupEmul(rando());
+    const stocks = angularFirestore.collection<Stock>('Collection-b');
+
+    await stocks.doc('path-a').set(FAKE_STOCK_DATA);
+
+    const sub = stocks.valueChanges().subscribe((data) => {
+      sub.unsubscribe();
+      try {
+        expect(data.length).toEqual(1);
+        expect(data).toEqual([FAKE_STOCK_DATA]);
+        angularFirestore.firestore.terminate();
+        done();
+      } catch (error) {
+        angularFirestore.firestore.terminate();
+        done(error);
+      }
+    });
+  })();
+});
+```
