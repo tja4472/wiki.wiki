@@ -9,7 +9,7 @@
 - [Cypress](Cypress)
 - [Eslint](Eslint)
 - Firebase
-  - [Emulator Suite](Firebase/Emulator-Suite)
+  - [Emulator Suite](Firebase-Emulator-Suite)
 - [GitHub Pull Request](Git-Hub-Pull-Request)
 - Ionic
   - [Ionic](Ionic)
