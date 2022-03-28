@@ -4,10 +4,27 @@
 - [Releases](https://github.com/angular/angular-cli/releases)
 - [Stack Overflow](https://stackoverflow.com/questions/tagged/angular-cli?tab=Active)
 
-## Install globally using npm
+# Install globally using npm
 
 ```sh
 npm install -g @angular/cli
+```
+
+# Create empty workspace
+
+- https://angular.io/cli/new
+
+```sh
+ng new my-workspace --create-application false
+```
+
+# Generate application
+
+- https://angular.io/cli/generate#application-command
+- Change to my-workspace folder.
+
+```sh
+ng generate application my-project --style=css --routing
 ```
 
 ## Differences
@@ -17,6 +34,8 @@ npm install -g @angular/cli
 - [9.0.0 - 9.0.5](https://github.com/cexbrayat/angular-cli-diff/compare/9.0.0...9.0.5)
 
 ## Use next version to create a new workspace and an initial Angular app.
+
+https://angular.io/cli/add
 
 ```sh
 npx @angular/cli@next new sample-project
