@@ -1,7 +1,6 @@
 - [Links](#links)
 - [cypress-angular](#cypress-angular)
   - [Generate application: my-project](#generate-application-my-project)
-- [Generate application](#generate-application)
 
 # Links
 
@@ -18,14 +17,5 @@
 ```sh
 ng new my-workspace --create-application false
 cd my-workspace
-ng generate application my-project --style=css --routing
-```
-
-# Generate application
-
-- https://angular.io/cli/generate#application-command
-- Change to my-workspace folder.
-
-```sh
 ng generate application my-project --style=css --routing
 ```
