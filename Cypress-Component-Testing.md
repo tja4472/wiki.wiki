@@ -1,0 +1,4 @@
+- [Component Testing](https://docs.cypress.io/guides/component-testing/introduction)
+- https://github.com/bahmutov/cypress-angular-unit-test
+- https://github.com/jscutlery/devkit/tree/main/packages/cypress-angular
+-

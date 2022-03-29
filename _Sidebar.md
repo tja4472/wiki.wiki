@@ -7,6 +7,7 @@
   - [Jest Builder](Angular-New-App-Jest-Builder)
   - [Jest Preset](Angular-New-App-Jest-Preset)
 - [Cypress](Cypress)
+  - [Component Testing](Cypress-Component-Testing)
 - [Eslint](Eslint)
 - Firebase
   - [Emulator Suite](Firebase-Emulator-Suite)
