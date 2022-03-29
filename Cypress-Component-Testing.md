@@ -1,9 +1,15 @@
+- [Links](#links)
 - [cypress-angular](#cypress-angular)
   - [Generate application: my-project](#generate-application-my-project)
 - [Generate application](#generate-application)
 
-- https://github.com/bahmutov/cypress-angular-unit-test
-- https://github.com/jscutlery/devkit/tree/main/packages/cypress-angular
+# Links
+
+- [Component Testing](https://docs.cypress.io/guides/component-testing/introduction)
+
+- GitHub
+  - [cypress-angular-unit-test](https://github.com/bahmutov/cypress-angular-unit-test)
+  - [cypress-angular](https://github.com/jscutlery/devkit/tree/main/packages/cypress-angular)
 
 # cypress-angular
 
