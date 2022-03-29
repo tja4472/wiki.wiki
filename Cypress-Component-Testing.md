@@ -1,13 +1,13 @@
 - [cypress-angular](#cypress-angular)
-  - [Generate application](#generate-application)
-- [Generate application](#generate-application-1)
+  - [Generate application: my-project](#generate-application-my-project)
+- [Generate application](#generate-application)
 
 - https://github.com/bahmutov/cypress-angular-unit-test
 - https://github.com/jscutlery/devkit/tree/main/packages/cypress-angular
 
 # cypress-angular
 
-## Generate application
+## Generate application: my-project
 
 ```sh
 ng new my-workspace --create-application false
