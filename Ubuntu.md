@@ -1,4 +1,6 @@
 - [Update Ubuntu via the Command Line](#update-ubuntu-via-the-command-line)
+- [Check Ubuntu Version](#check-ubuntu-version)
+- [Take screenshot](#take-screenshot)
 - [Install Chrome](#install-chrome)
 - [Manuals](#manuals)
   - [apt-key](#apt-key)
@@ -26,6 +28,24 @@
 ```bash
 sudo apt update && sudo apt upgrade -y
 ```
+
+# Check Ubuntu Version
+
+```bash
+lsb_release -a
+```
+
+# Take screenshot
+
+- https://ubuntuhandbook.org/index.php/2020/09/7-screenshot-tools-ubuntu-desktop/
+
+- whole screen: Press PrintScreen.
+- focused app: Press Alt + PrintScreen.
+- selected area: Press Shift + PrintScreen.
+
+Result saved in Pictures.
+
+- Launch the tool by searching for `screenshot` from system application folder.
 
 # Install Chrome
 
@@ -222,6 +242,7 @@ git config --global user.email tja2353@gmail.com
 ```bash
 git config --global pull.rebase false
 ```
+
 ## Install vscode extension
 
 To allow logging in to GitHub.
