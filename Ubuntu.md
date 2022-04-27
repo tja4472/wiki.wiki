@@ -10,6 +10,8 @@
 - [Run ‘sudo’ Command Without Entering a Password](#run-sudo-command-without-entering-a-password)
 - [NVM - Node Version Manager](#nvm---node-version-manager)
   - [Website](#website)
+  - [Find version of nvm](#find-version-of-nvm)
+  - [Get the latest LTS version of node and migrate your existing installed packages](#get-the-latest-lts-version-of-node-and-migrate-your-existing-installed-packages)
   - [List versions](#list-versions)
   - [Set default node version](#set-default-node-version)
   - [Migrating Global Packages While Installing](#migrating-global-packages-while-installing)
@@ -154,6 +156,18 @@ This setting is done in the `/etc/sudoers` file.
 ## Website
 
 https://github.com/nvm-sh/nvm
+
+## Find version of nvm
+
+```bash
+nvm --version
+```
+
+## Get the latest LTS version of node and migrate your existing installed packages
+
+```bash
+nvm install 'lts/*' --reinstall-packages-from=current
+```
 
 ## List versions
 
