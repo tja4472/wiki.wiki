@@ -52,7 +52,7 @@
 # Install Nx globally
 
 ```sh
-npm install nx --global
+npm install nx --location=global
 ```
 
 # Migrating to the latest Nx version
