@@ -1,7 +1,18 @@
+- [eslint.options](#eslintoptions)
 - [typescript.preferences.useAliasesForRenames](#typescriptpreferencesusealiasesforrenames)
   - [useAliasesForRenames = true](#usealiasesforrenames--true)
   - [useAliasesForRenames = false](#usealiasesforrenames--false)
 - [search.exclude](#searchexclude)
+
+# eslint.options
+
+```json
+"eslint.options": {
+  "parserOptions": { "ecmaVersion": 2017 },
+  "env": { "es6": true }
+}
+```
+
 # typescript.preferences.useAliasesForRenames
 
 ```ts
