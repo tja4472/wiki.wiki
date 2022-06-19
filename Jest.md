@@ -9,6 +9,7 @@
 
 # Links
 
+- [Configuration](https://jestjs.io/docs/configuration)
 - [Issues](https://github.com/facebook/jest/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - [ChangeLog](https://github.com/facebook/jest/blob/main/CHANGELOG.md)
 - [StackOverflow](https://stackoverflow.com/questions/tagged/jestjs)
