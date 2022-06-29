@@ -54,8 +54,11 @@ https://github.com/typescript-eslint/typescript-eslint/blob/master/packages/esli
 # vscode
 
 ```json
+// settings.json
 "eslint.options": {
-  "parserOptions": { "ecmaVersion": 2017 },
-  "env": { "es6": true }
+  "overrideConfig" : {
+    // https://eslint.org/docs/latest/user-guide/configuring/language-options#specifying-parser-options
+    "parserOptions": { "ecmaVersion": "latest" },
+  }
 }
 ```
