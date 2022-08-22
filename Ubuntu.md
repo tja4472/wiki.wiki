@@ -1,6 +1,7 @@
 - [Update Ubuntu via the Command Line](#update-ubuntu-via-the-command-line)
 - [Check Ubuntu Version](#check-ubuntu-version)
 - [Take screenshot](#take-screenshot)
+- [Pending Update of Snap Store](#pending-update-of-snap-store)
 - [Install Chrome](#install-chrome)
 - [Manuals](#manuals)
   - [apt-key](#apt-key)
@@ -48,6 +49,12 @@ lsb_release -a
 Result saved in Pictures.
 
 - Launch the tool by searching for `screenshot` from system application folder.
+
+# Pending Update of Snap Store
+
+```bash
+sudo snap refresh
+```
 
 # Install Chrome
 
