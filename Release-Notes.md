@@ -29,6 +29,7 @@
 - [jest-preset-angular](https://github.com/thymikee/jest-preset-angular/blob/main/CHANGELOG.md)
 - [karma](https://github.com/karma-runner/karma/releases)
 - [lint-staged](https://github.com/okonet/lint-staged/releases)
+- [ng-mocks](https://github.com/help-me-mom/ng-mocks/blob/master/CHANGELOG.md)
 - [npm](https://github.com/npm/cli/blob/latest/CHANGELOG.md)
 - [nx](https://github.com/nrwl/nx/releases)
 - [prettier](https://github.com/prettier/prettier/releases)
