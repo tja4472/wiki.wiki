@@ -2,6 +2,7 @@
 - [Issues](https://github.com/ngrx/platform/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
 - [Stack Overflow](https://stackoverflow.com/questions/tagged/ngrx?tab=Active)
 - [NgRx: Patterns and Techniques](https://blog.nrwl.io/ngrx-patterns-and-techniques-f46126e2b1e5)
+- https://timdeschryver.dev/blog/testing-an-ngrx-project
 
 # Install
 
