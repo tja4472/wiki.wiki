@@ -10,6 +10,7 @@
 - [@testing-library/jest-dom](https://github.com/testing-library/jest-dom/releases)
 - [@testing-library/user-event](https://github.com/testing-library/user-event/releases)
 - [@typescript-eslint](https://github.com/typescript-eslint/typescript-eslint/blob/master/CHANGELOG.md)
+- [core-js](https://github.com/zloirock/core-js/blob/master/CHANGELOG.md)
 - [cypress](https://github.com/cypress-io/cypress/releases)
 - [cypress-firebase](https://github.com/prescottprue/cypress-firebase/releases)
 - [date-fns](https://github.com/date-fns/date-fns/blob/master/CHANGELOG.md)
