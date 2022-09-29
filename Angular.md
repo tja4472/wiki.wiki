@@ -1,4 +1,5 @@
 - [Links](#links)
+- [Create a workspace and initial application](#create-a-workspace-and-initial-application)
 - [Tree-shakable providers](#tree-shakable-providers)
 - [Create component - ComponentBComponent](#create-component---componentbcomponent)
   - [Generate module](#generate-module)
@@ -17,6 +18,12 @@
 - [Routing & Navigation](https://angular.io/guide/router)
 - [Testing](https://angular.io/guide/testing)
 - https://update.angular.io/
+
+# Create a workspace and initial application
+
+```bash
+ng new my-app
+```
 
 # Tree-shakable providers
 
