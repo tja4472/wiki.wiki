@@ -28,3 +28,15 @@ Remove-Item –path c:\testfolder –recurse
 ```
 
 May need -force
+
+# How to record a PowerShell command session on Windows 10
+
+https://www.windowscentral.com/how-record-powershell-command-session-windows-10
+
+```sh
+Start-Transcript -Path "C:\FOLDER\PATH\POWERSHELL_TRANSCRIPT_FILENAME.txt" -NoClobber
+```
+
+```sh
+Stop-Transcript
+```
