@@ -1,4 +1,5 @@
 - [Type Assertions](#type-assertions)
+- [unary plus (+) operator](#unary-plus--operator)
 
 # Type Assertions
 
@@ -59,4 +60,15 @@ const customerNotOk2 = <Customer>{
 const customerNotOk4 = { customerId: 'customerId', name: 'name' } as Customer;
 const customerNotOk5 = <Customer>{ customerId: 'customerId', name: 'name' };
 const customerNotOk6 = { somethingElse: '' } as unknown as Customer;
+```
+
+# unary plus (+) operator
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Unary_plus
+
+The unary plus (+) operator precedes its operand and evaluates to its operand but attempts to convert it into a number, if it isn't already.
+
+```ts
+console.log(+'12.34');
+// expected output: 12.34
 ```
