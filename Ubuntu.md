@@ -2,6 +2,9 @@
 - [Check Ubuntu Version](#check-ubuntu-version)
 - [Take screenshot](#take-screenshot)
 - [Pending Update of Snap Store](#pending-update-of-snap-store)
+- [Environment variable](#environment-variable)
+  - [Set](#set)
+  - [Print](#print)
 - [Install Chrome](#install-chrome)
 - [Manuals](#manuals)
   - [apt-key](#apt-key)
@@ -54,6 +57,20 @@ Result saved in Pictures.
 
 ```bash
 sudo snap refresh
+```
+
+# Environment variable
+
+## Set
+
+```bash
+export TS_JEST_LOG=ts-jest.log
+```
+
+## Print
+
+```bash
+printenv TS_JEST_LOG
 ```
 
 # Install Chrome
