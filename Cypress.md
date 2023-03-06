@@ -8,6 +8,7 @@
   - [6.2. Add angular.spec.ts](#62-add-angularspects)
 - [7. Hooks](#7-hooks)
 - [8. Excluding and Including Tests](#8-excluding-and-including-tests)
+- [spy.getCall](#spygetcall)
 
 # 1. Links
 
@@ -151,5 +152,35 @@ To skip a specified suite or test, append .skip() to the function. All nested su
 ```ts
 it.skip('returns "fizz" when number is multiple of 3', () => {
   numsExpectedToEq([9, 12, 18], 'fizz');
+});
+```
+
+# spy.getCall
+
+```typescript
+it('Sinon spy', () => {
+  // https://sinonjs.org/releases/v15/spies/
+  // https://docs.cypress.io/api/commands/spy
+
+  const obj = {
+    foo(s: string) {},
+  };
+
+  const spy = cy.spy(obj, 'foo').as('anyArgs');
+
+  obj.foo('hello');
+
+  cy.get('@anyArgs').should('be.called');
+
+  cy.get('@anyArgs').should((a) => {
+    // eslint-disable-next-line @typescript-eslint/consistent-type-assertions
+    const spy = a as unknown as Sinon.SinonSpy;
+    expect(spy.callCount).to.be.equal(1);
+
+    expect(spy.args[0][0]).to.be.equal('hello');
+
+    const spyCall = spy.getCall(0);
+    expect(spyCall.args[0]).to.be.equal('hello');
+  });
 });
 ```
