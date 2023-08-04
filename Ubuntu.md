@@ -2,6 +2,7 @@
 - [Check Ubuntu Version](#check-ubuntu-version)
 - [Take screenshot](#take-screenshot)
 - [Pending Update of Snap Store](#pending-update-of-snap-store)
+- [snap has no updates available](#snap-has-no-updates-available)
 - [Environment variable](#environment-variable)
   - [Set](#set)
   - [Print](#print)
@@ -57,6 +58,12 @@ Result saved in Pictures.
 
 ```bash
 sudo snap refresh
+```
+
+# snap has no updates available
+
+```bash
+killall snap-store
 ```
 
 # Environment variable
