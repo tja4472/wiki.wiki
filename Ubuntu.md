@@ -16,6 +16,7 @@
 - [NVM - Node Version Manager](#nvm---node-version-manager)
   - [Website](#website)
   - [Find version of nvm](#find-version-of-nvm)
+  - [Install or update nvm](#install-or-update-nvm)
   - [Get the latest LTS version of node and migrate your existing installed packages](#get-the-latest-lts-version-of-node-and-migrate-your-existing-installed-packages)
   - [List versions](#list-versions)
   - [Set default node version](#set-default-node-version)
@@ -192,6 +193,12 @@ https://github.com/nvm-sh/nvm
 
 ```bash
 nvm --version
+```
+
+## Install or update nvm
+
+```bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash
 ```
 
 ## Get the latest LTS version of node and migrate your existing installed packages
