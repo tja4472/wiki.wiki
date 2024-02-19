@@ -3,6 +3,7 @@
 - [Take screenshot](#take-screenshot)
 - [Pending Update of Snap Store](#pending-update-of-snap-store)
 - [snap has no updates available](#snap-has-no-updates-available)
+- [Change Boot Order in Windows Linux Dual Boot with Grub Customizer](#change-boot-order-in-windows-linux-dual-boot-with-grub-customizer)
 - [Environment variable](#environment-variable)
   - [Set](#set)
   - [Print](#print)
@@ -65,6 +66,20 @@ sudo snap refresh
 
 ```bash
 killall snap-store
+```
+
+# Change Boot Order in Windows Linux Dual Boot with Grub Customizer
+
+https://itsfoss.com/install-grub-customizer-ubuntu/
+
+https://launchpad.net/grub-customizer
+
+https://launchpad.net/~danielrichter2007/+archive/ubuntu/grub-customizer
+
+```bash
+sudo add-apt-repository ppa:danielrichter2007/grub-customizer
+sudo apt-get update
+sudo apt-get install grub-customizer
 ```
 
 # Environment variable
