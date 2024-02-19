@@ -1,21 +1,8 @@
 - [Links](#links)
-- [cypress-angular](#cypress-angular)
-  - [Generate application: my-project](#generate-application-my-project)
 
 # Links
 
-- [Component Testing](https://docs.cypress.io/guides/component-testing/introduction)
+- [Angular Component Testing](https://docs.cypress.io/guides/component-testing/angular/overview)
 
 - GitHub
-  - [cypress-angular-unit-test](https://github.com/bahmutov/cypress-angular-unit-test)
-  - [cypress-angular](https://github.com/jscutlery/devkit/tree/main/packages/cypress-angular)
-
-# cypress-angular
-
-## Generate application: my-project
-
-```sh
-ng new my-workspace --create-application false
-cd my-workspace
-ng generate application my-project --style=css --routing
-```
+  - [Component test issues](https://github.com/cypress-io/cypress/issues?q=is%3Aissue+label%3ACT+sort%3Aupdated-desc+is%3Aopen)
