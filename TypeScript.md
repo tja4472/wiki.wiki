@@ -1,5 +1,108 @@
+- [Object Literal Initialization](#object-literal-initialization)
+- [Dynamic Initialization Using Interfaces](#dynamic-initialization-using-interfaces)
+- [Dynamic Initialization Using Types](#dynamic-initialization-using-types)
+- [Using arrow function](#using-arrow-function)
+- [Using named function](#using-named-function)
+- [Using Factory Functions](#using-factory-functions)
 - [Type Assertions](#type-assertions)
 - [unary plus (+) operator](#unary-plus--operator)
+
+# Object Literal Initialization
+
+```ts
+// Object Literal Initialization
+const obj = {
+  numberProp: 42,
+  stringProp: 'Hello',
+};
+```
+
+# Dynamic Initialization Using Interfaces
+
+```ts
+// Dynamic Initialization Using Interfaces
+interface Sample {
+  numberProp: number;
+  stringProp: string;
+}
+
+const obj: Sample = {
+  numberProp: 42,
+  stringProp: 'Hello',
+};
+```
+
+# Dynamic Initialization Using Types
+
+```ts
+// Dynamic Initialization Using Types
+type Sample = {
+  numberProp: number;
+  stringProp: string;
+};
+
+const obj: Sample = {
+  numberProp: 42,
+  stringProp: 'Hello',
+};
+```
+
+# Using arrow function
+
+```ts
+// Using arrow function
+type Sample = {
+  numberProp: number;
+  stringProp: string;
+};
+
+const createSample = () =>
+  <Sample>{
+    numberProp: 42,
+    stringProp: 'Hello',
+  };
+
+const obj = createSample();
+```
+
+# Using named function
+
+```ts
+// Using named function
+type Sample = {
+  numberProp: number;
+  stringProp: string;
+};
+
+function createSample() {
+  return <Sample>{
+    numberProp: 42,
+    stringProp: 'Hello',
+  };
+}
+
+const obj = createSample();
+```
+
+# Using Factory Functions
+
+```ts
+// Using Factory Functions
+//
+// Another method to initialize objects is by using factory functions. These
+// functions return an object, allowing for more dynamic and flexible
+// initialization.
+function createSample(num: number, str: string) {
+  return {
+    numberProp: num,
+    stringProp: str,
+  };
+}
+
+const obj = createSample(42, 'Hello');
+```
+
+https://marketsplash.com/tutorials/typescript/how-to-initialize-an-object-in-typescript/
 
 # Type Assertions
 
