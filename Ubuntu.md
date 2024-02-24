@@ -1,3 +1,4 @@
+- [How to Fix JavaScript Heap Out of Memory Error on macOS and Linux](#how-to-fix-javascript-heap-out-of-memory-error-on-macos-and-linux)
 - [Update Ubuntu via the Command Line](#update-ubuntu-via-the-command-line)
 - [Check Ubuntu Version](#check-ubuntu-version)
 - [Take screenshot](#take-screenshot)
@@ -31,6 +32,12 @@
   - [Install vscode extension](#install-vscode-extension)
   - [Install nvm](#install-nvm)
   - [Install Java](#install-java)
+
+# How to Fix JavaScript Heap Out of Memory Error on macOS and Linux
+
+```bash
+export NODE_OPTIONS=--max-old-space-size=4096
+```
 
 # Update Ubuntu via the Command Line
 
