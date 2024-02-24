@@ -5,7 +5,7 @@
 - [@angular-builders/jest](https://github.com/just-jeb/angular-builders/blob/master/packages/jest/CHANGELOG.md)
 - [@angular-eslint](https://github.com/angular-eslint/angular-eslint/blob/master/CHANGELOG.md)
 - [@firebase/rules-unit-testing](https://github.com/firebase/firebase-js-sdk/blob/master/packages/rules-unit-testing/CHANGELOG.md)
-- [@ngrx](https://github.com/ngrx/platform/blob/master/CHANGELOG.md)
+- [@ngrx](https://github.com/ngrx/platform/blob/main/CHANGELOG.md)
 - [@testing-library/angular](https://github.com/testing-library/angular-testing-library/releases)
 - [@testing-library/jest-dom](https://github.com/testing-library/jest-dom/releases)
 - [@testing-library/user-event](https://github.com/testing-library/user-event/releases)
