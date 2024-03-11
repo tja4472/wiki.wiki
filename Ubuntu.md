@@ -118,11 +118,7 @@ Add your environment variable at the end of the file:
 MY_VARIABLE="My Value"
 ```
 
-Save and exit the file. For the changes to take effect, either reboot the system or run:
-
-```bash
-source /etc/environment
-```
+Save and exit the file. For the changes to take effect, reboot the system.
 
 # Install Chrome
 
