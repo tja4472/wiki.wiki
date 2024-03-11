@@ -8,6 +8,7 @@
 - [Environment variable](#environment-variable)
   - [Set](#set)
   - [Print](#print)
+  - [System-wide Environment Variables](#system-wide-environment-variables)
 - [Install Chrome](#install-chrome)
 - [Manuals](#manuals)
   - [apt-key](#apt-key)
@@ -101,6 +102,26 @@ export TS_JEST_LOG=ts-jest.log
 
 ```bash
 printenv TS_JEST_LOG
+```
+
+## System-wide Environment Variables
+
+For system-wide environment variables, edit the /etc/environment file. This file contains a list of key-value pairs, one per line:
+
+```bash
+sudo nano /etc/environment
+```
+
+Add your environment variable at the end of the file:
+
+```bash
+MY_VARIABLE="My Value"
+```
+
+Save and exit the file. For the changes to take effect, either reboot the system or run:
+
+```bash
+source /etc/environment
 ```
 
 # Install Chrome
