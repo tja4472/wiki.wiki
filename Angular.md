@@ -22,7 +22,7 @@
 # Create a workspace and initial application
 
 ```bash
-ng new my-app
+ng new my-app --style=scss --routing --ssr=false --inline-style --inline-template
 ```
 
 # Tree-shakable providers
