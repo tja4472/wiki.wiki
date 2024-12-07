@@ -3,6 +3,7 @@
   - [Angular](Angular)
   - [Angular CLI](Angular-CLI)
   - [Angular Components](Angular-Components)
+  - [Jest Test Service](Angular-Jest-Test-Service)
 - [Angular New App](Angular-New-App)
   - [Jest Builder](Angular-New-App-Jest-Builder)
   - [Jest Preset](Angular-New-App-Jest-Preset)
